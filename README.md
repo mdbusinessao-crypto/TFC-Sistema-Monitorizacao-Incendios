@@ -53,9 +53,28 @@ TFC-Sistema-Monitorizacao-Incendios/
 │   └── consultas_teste.sql
 │
 ├── Interface-Web/
-│   ├── 
-│   ├── 
-│   ├── 
+│   ├── 01-componente-01.css
+│   ├── 01-componente-01.html
+│   ├── 01-componente-01.js
+│   ├── 02-componente-02.css
+│   ├── 03-histórico.css
+│   ├── 04-eventos.css
+│   ├── 05-global.css
+│   ├── 06-salas-monitoradas.css
+│   ├── 06-salas-monitoradas.html
+│   ├── 06-salas-monitoradas.js
+│   ├── 07-combate-ao-incêndio.css
+│   ├── 07-combate-ao-incêndio.html
+│   ├── 07-combate-ao-incêndio.js
+│   ├── 08-componente-08.css
+│   ├── 08-componente-08.html
+│   ├── 08-componente-08.js
+│   ├── 09-alertas-atuais.css
+│   ├── 09-alertas-atuais.html
+│   ├── 09-alertas-atuais.js
+│   ├── 10-componente-10.css
+│   ├── 10-componente-10.html
+│   ├── 10-componente-10.js
 │   ├── README.md
 │   └── MAPA_COMPONENTES.md
 │
