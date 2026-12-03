@@ -1,0 +1,2472 @@
+[
+    {
+        "id": "f335b0663cd58aa3",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ba34adf25e52301a",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Teste",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "1ed81ce4d9613dbc",
+        "type": "postgreSQLConfig",
+        "name": "",
+        "host": "127.0.0.1",
+        "hostFieldType": "str",
+        "port": 5432,
+        "portFieldType": "num",
+        "database": "imetro_incendio",
+        "databaseFieldType": "str",
+        "ssl": "false",
+        "sslFieldType": "bool",
+        "applicationName": "",
+        "applicationNameType": "str",
+        "max": 10,
+        "maxFieldType": "num",
+        "idle": 1000,
+        "idleFieldType": "num",
+        "connectionTimeout": 10000,
+        "connectionTimeoutFieldType": "num",
+        "userFieldType": "cred",
+        "userEnv": "",
+        "passwordFieldType": "cred",
+        "passwordEnv": ""
+    },
+    {
+        "id": "ec5b3b73aaecab44",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "fixed",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "fc3871dc3784a196",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "c840b5f46acc692e",
+        "type": "ui-page",
+        "name": "Dashboard",
+        "ui": "ec5b3b73aaecab44",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "fc3871dc3784a196",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "037ac3e19df0e6be",
+        "type": "ui-group",
+        "name": "Estado em Tempo Real",
+        "page": "c840b5f46acc692e",
+        "width": "12",
+        "height": "5",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a54a4c435a4069a8",
+        "type": "ui-page",
+        "name": "Histórico",
+        "ui": "ec5b3b73aaecab44",
+        "path": "/page2",
+        "icon": "chart-line",
+        "layout": "grid",
+        "theme": "fc3871dc3784a196",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "ebc11f27de54d070",
+        "type": "ui-group",
+        "name": "Histórico das Leituras",
+        "page": "a54a4c435a4069a8",
+        "width": "12",
+        "height": "12",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "3fd043a15c6ef4cb",
+        "type": "ui-page",
+        "name": "Eventos",
+        "ui": "ec5b3b73aaecab44",
+        "path": "/page3",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "fc3871dc3784a196",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "fe0a3791a90bf8fc",
+        "type": "ui-group",
+        "name": "Últimos Eventos",
+        "page": "3fd043a15c6ef4cb",
+        "width": "12",
+        "height": "10",
+        "order": 1,
+        "showTitle": true,
+        "className": "eventos-fixo",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "2d9ed067ebe5cc33",
+        "type": "ui-theme",
+        "name": "Theme 2",
+        "colors": {
+            "surface": "#18191b",
+            "primary": "#0d74ce",
+            "bgPage": "#111113",
+            "groupBg": "#212225",
+            "groupOutline": "#363a3f"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "a56352d289fe47e3",
+        "type": "ui-group",
+        "name": "Salas Monitoradas",
+        "page": "c840b5f46acc692e",
+        "width": "12",
+        "height": "3",
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "034f4ca3ba4d119d",
+        "type": "telegram bot",
+        "botname": "IMETRO Incêndio",
+        "usernames": "",
+        "chatids": "",
+        "baseapiurl": "",
+        "testenvironment": false,
+        "updatemode": "polling",
+        "pollinterval": 300,
+        "usesocks": false,
+        "sockshost": "",
+        "socksprotocol": "socks5",
+        "socksport": 6667,
+        "socksusername": "anonymous",
+        "sockspassword": "",
+        "bothost": "",
+        "botpath": "",
+        "localbothost": "0.0.0.0",
+        "localbotport": 8443,
+        "publicbotport": 8443,
+        "privatekey": "",
+        "certificate": "",
+        "useselfsignedcertificate": false,
+        "sslterminated": false,
+        "verboselogging": false
+    },
+    {
+        "id": "6d023a50067a10d2",
+        "type": "ui-group",
+        "name": "Combate ao Incêndio",
+        "page": "c840b5f46acc692e",
+        "width": "12",
+        "height": "4",
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "18fb1c890fa29180",
+        "type": "ui-group",
+        "name": "Resumo Geral",
+        "page": "c840b5f46acc692e",
+        "width": "12",
+        "height": "3",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "4f6737364b539e81",
+        "type": "ui-spacer",
+        "group": "a56352d289fe47e3",
+        "name": "Alertas Atuais",
+        "tooltip": "",
+        "order": 3,
+        "width": "4",
+        "height": "8",
+        "className": ""
+    },
+    {
+        "id": "aa834194faf31a05",
+        "type": "ui-group",
+        "name": "Histórico de Incidentes",
+        "page": "c840b5f46acc692e",
+        "width": "6",
+        "height": "6",
+        "order": 5,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "ab2ac72e82069494",
+        "type": "ui-group",
+        "name": "Gráfico de Temperatura e MQ-2",
+        "page": "c840b5f46acc692e",
+        "width": 6,
+        "height": "6",
+        "order": 6,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "47a9c2bbdb463de4",
+        "type": "mqtt in",
+        "z": "f335b0663cd58aa3",
+        "name": "",
+        "topic": "imetro/incendio/dados",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "ba34adf25e52301a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 140,
+        "wires": [
+            [
+                "349853bdfd106191"
+            ]
+        ]
+    },
+    {
+        "id": "c512742a63c73644",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 820,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "349853bdfd106191",
+        "type": "json",
+        "z": "f335b0663cd58aa3",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 370,
+        "y": 140,
+        "wires": [
+            [
+                "d79d0021a065a1ce",
+                "27a2a7066bfeadd6",
+                "f1ed0a70730ffac2",
+                "be63b23e551ba9ee",
+                "727ac52ee9862ef4",
+                "7e55a66be077b534",
+                "f9eba1bcf375c202"
+            ]
+        ]
+    },
+    {
+        "id": "a375785a2cf8b850",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Gravar leitura",
+        "query": "INSERT INTO leituras (\n    temperatura,\n    humidade,\n    gas,\n    chama,\n    estado,\n    sala_id,\n    timestamp_deteccao_ms,\n    timestamp_publicacao_ms,\n    timestamp_rececao_nodered_ms,\n    tempo_desde_deteccao_ms,\n    tempo_aquisicao_classificacao_ms,\n    relogio_sincronizado\n)\nVALUES (\n    $1, $2, $3, $4, $5, $6,\n    $7, $8, $9, $10, $11, $12\n);",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 840,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d79d0021a065a1ce",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "function 1",
+        "func": "\nconst dados = msg.payload;\n\nif (!dados || typeof dados !== \"object\" || Array.isArray(dados)) {\n    node.warn(\"Mensagem inválida: era esperado um objeto JSON.\");\n    return null;\n}\n\n// Identificar a sala pelo tópico MQTT\nconst topic = String(msg.topic || \"\");\nconst match = topic.match(/(?:^|\\/)sala\\/([1-3])\\/dados$/);\n\nlet sala_id;\n\nif (match) {\n    // Exemplo: imetro/incendio/sala/2/dados\n    // O tópico identifica a Sala 02\n    sala_id = Number(match[1]);\n\n} else if (dados.sala_id !== undefined &&\n    dados.sala_id !== null &&\n    dados.sala_id !== \"\") {\n    // Alternativa: a própria mensagem informa a sala\n    sala_id = Number(dados.sala_id);\n\n} else if (topic === \"imetro/incendio/dados\") {\n    // Compatibilidade com o ESP32 atual\n    sala_id = 1;\n\n} else {\n    node.warn(\"Não foi possível identificar a sala. Tópico: \" + topic);\n    return null;\n}\n\n// Aceitar somente as salas existentes\nif (![1, 2, 3].includes(sala_id)) {\n    node.warn(\"Identificador de sala inválido: \" + sala_id);\n    return null;\n}\n\n// Validar os valores dos sensores\nfunction numeroValido(valor) {\n    if (valor === null || valor === undefined || String(valor).trim() === \"\") {\n        return null;\n    }\n\n    const numero = Number(valor);\n    return Number.isFinite(numero) ? numero : null;\n}\n\nconst temperatura = numeroValido(dados.temperatura);\nconst humidade = numeroValido(dados.humidade);\nconst gas = numeroValido(dados.gas);\n\nif (temperatura === null || humidade === null || gas === null) {\n    node.warn(\"Leitura inválida: temperatura, humidade ou gás em falta.\");\n    return null;\n}\n\nif (dados.estado === undefined ||\n    dados.estado === null ||\n    String(dados.estado).trim() === \"\") {\n    node.warn(\"Leitura inválida: estado do sistema em falta.\");\n    return null;\n}\n\n// Interpretar a deteção de chama\nconst chama =\n    dados.chama === true ||\n    Number(dados.chama) === 1 ||\n    String(dados.chama).toLowerCase() === \"true\";\n// Obter os dados recebidos\nconst p = msg.payload;\n\n// Registar o instante de receção no Node-RED\nconst timestampRececaoNodeRedMs = Date.now();\n\n// Converter campos numéricos opcionais.\n// Quando o campo não existe, guardar NULL.\nfunction numeroOuNull(valor) {\n    if (valor === null || valor === undefined || valor === \"\") {\n        return null;\n    }\n\n    const numero = Number(valor);\n    return Number.isFinite(numero) ? numero : null;\n}\n\n// Converter o estado de sincronização do relógio\nfunction booleanoOuNull(valor) {\n    if (valor === true || valor === \"true\") return true;\n    if (valor === false || valor === \"false\") return false;\n    return null;\n}\n\n// Identificar a sala pelo tópico MQTT\nconst topico = String(msg.topic || \"\");\nconst correspondencia = topico.match(/\\/sala\\/(\\d+)\\/dados$/);\n\nlet salaId;\n\nif (correspondencia) {\n    salaId = Number(correspondencia[1]);\n} else if (p.sala_id !== undefined && p.sala_id !== null) {\n    salaId = Number(p.sala_id);\n} else if (topico === \"imetro/incendio/dados\") {\n    salaId = 1;\n} else {\n    node.error(\"Não foi possível identificar a sala.\", msg);\n    return null;\n}\n\n// Validar o ID da sala\nif (!Number.isInteger(salaId) || salaId < 1) {\n    node.error(\"O ID da sala é inválido.\", msg);\n    return null;\n}\n\n// Preparar os 12 parâmetros na mesma ordem do SQL\nmsg.params = [\n    numeroOuNull(p.temperatura),                    // $1\n    numeroOuNull(p.humidade),                        // $2\n    numeroOuNull(p.gas),                             // $3\n    p.chama === true || Number(p.chama) === 1,      // $4\n    String(p.estado || \"SEM_DADOS\"),                 // $5\n    salaId,                                          // $6\n    numeroOuNull(p.timestamp_deteccao_ms),           // $7\n    numeroOuNull(p.timestamp_publicacao_ms),         // $8\n    timestampRececaoNodeRedMs,                       // $9\n    numeroOuNull(p.tempo_desde_deteccao_ms),         // $10\n    numeroOuNull(p.tempo_aquisicao_classificacao_ms),// $11\n    booleanoOuNull(p.relogio_sincronizado)           // $12\n];\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 80,
+        "wires": [
+            [
+                "a375785a2cf8b850",
+                "7ca59774e0341da0"
+            ]
+        ]
+    },
+    {
+        "id": "27a2a7066bfeadd6",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Enviar temperatura",
+        "func": "msg.payload = msg.payload.temperatura;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 120,
+        "wires": [
+            [
+                "c512742a63c73644",
+                "0fc0616519829a24"
+            ]
+        ]
+    },
+    {
+        "id": "f1ed0a70730ffac2",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Enviar humidade",
+        "func": "msg.payload = msg.payload.humidade;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 160,
+        "wires": [
+            [
+                "5e42537695c58bd4"
+            ]
+        ]
+    },
+    {
+        "id": "be63b23e551ba9ee",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Enviar MQ-2",
+        "func": "msg.payload = msg.payload.gas;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 200,
+        "wires": [
+            [
+                "2397f35293eb2983"
+            ]
+        ]
+    },
+    {
+        "id": "0520fc52328d30c2",
+        "type": "ui-text",
+        "z": "f335b0663cd58aa3",
+        "group": "",
+        "order": 5,
+        "width": "12",
+        "height": "3",
+        "name": "",
+        "label": "Estado do sistema",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": true,
+        "font": "",
+        "fontSize": 16,
+        "color": "#d6d4d1",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 810,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "727ac52ee9862ef4",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Enviar estado",
+        "func": "const estado = msg.payload.estado;\n\nif (estado === \"ATENCAO\") {\n    msg.payload = \"✓ ATENÇÃO\";\n    msg.ui_update = {\n        color: \"#16a34a\"\n    };\n}\nelse if (estado === \"ALERTA\") {\n    msg.payload = \"⚠ ALERTA\";\n    msg.ui_update = {\n        color: \"#eab308\"\n    };\n}\nelse if (estado === \"PERIGO\") {\n    msg.payload = \"🔥 PERIGO\";\n    msg.ui_update = {\n        color: \"#dc2626\"\n    };\n}\nelse {\n    msg.payload = estado;\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "47373357c5f19426",
+        "type": "ui-text",
+        "z": "f335b0663cd58aa3",
+        "group": "",
+        "order": 5,
+        "width": "12",
+        "height": "3",
+        "name": "",
+        "label": "Estado da chama",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": true,
+        "font": "",
+        "fontSize": 16,
+        "color": "#f2eeee",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 810,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "7e55a66be077b534",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Enviar chama",
+        "func": "const chama = msg.payload.chama;\n\nconst detectada =\n    chama === 1 ||\n    chama === \"1\" ||\n    chama === true ||\n    chama === \"true\";\n\nif (detectada) {\n    msg.payload = \"🔥 DETECTADA\";\n    msg.ui_update = {\n        color: \"#dc2626\"\n    };\n} else {\n    msg.payload = \"✓ NÃO DETECTADA\";\n    msg.ui_update = {\n        color: \"#16a34a\"\n    };\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0fc0616519829a24",
+        "type": "ui-gauge",
+        "z": "f335b0663cd58aa3",
+        "name": "",
+        "group": "037ac3e19df0e6be",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": "5",
+        "gtype": "gauge-34",
+        "gstyle": "needle",
+        "title": "Temperatura",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "60",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "100",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 830,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5e42537695c58bd4",
+        "type": "ui-gauge",
+        "z": "f335b0663cd58aa3",
+        "name": "",
+        "group": "037ac3e19df0e6be",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": "5",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Humidade",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "40",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "100",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 830,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2397f35293eb2983",
+        "type": "ui-gauge",
+        "z": "f335b0663cd58aa3",
+        "name": "",
+        "group": "037ac3e19df0e6be",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": "5",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "MQ-2",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "ADC",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "2000",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "3000",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4095",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "4095",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 830,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "49421fb430639a79",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "037ac3e19df0e6be",
+        "page": "",
+        "ui": "",
+        "name": "",
+        "order": 1,
+        "width": "12",
+        "height": "2",
+        "head": "",
+        "format": "<template>\n    <div class=\"dashboard-header\">\n\n        <div class=\"header-content\">\n\n            <div class=\"header-text\">\n\n                <div class=\"dashboard-title\">\n                    SISTEMA DE MONITORIZAÇÃO DE INCÊNDIOS\n                </div>\n\n                <div class=\"dashboard-subtitle\">\n                    IMETRO • Plataforma de Monitorização em Tempo Real\n                </div>\n\n            </div>\n\n            <div class=\"clock-box\">\n\n                <div class=\"clock-label\">\n                    HORA ATUAL\n                </div>\n\n                <div class=\"clock-time\">\n                    {{ time }}\n                </div>\n\n                <div class=\"clock-date\">\n                    {{ date }}\n                </div>\n\n            </div>\n\n        </div>\n\n    </div>\n</template>\n\n<script>\nexport default {\n\n    data() {\n\n        return {\n            time: \"\",\n            date: \"\",\n            timer: null\n        }\n\n    },\n\n    methods: {\n\n        updateClock() {\n\n            const now = new Date()\n\n            this.time =\n                new Intl.DateTimeFormat(\n                    \"pt-PT\",\n                    {\n                        hour: \"2-digit\",\n                        minute: \"2-digit\",\n                        second: \"2-digit\",\n                        hour12: false\n                    }\n                ).format(now)\n\n            this.date =\n                new Intl.DateTimeFormat(\n                    \"pt-PT\",\n                    {\n                        weekday: \"long\",\n                        day: \"2-digit\",\n                        month: \"long\",\n                        year: \"numeric\"\n                    }\n                ).format(now)\n        }\n    },\n\n    mounted() {\n\n        this.updateClock()\n\n        this.timer =\n            setInterval(\n                this.updateClock,\n                1000\n            )\n    },\n\n    unmounted() {\n\n        clearInterval(this.timer)\n\n    }\n\n}\n</script>\n\n<style>\n\n.dashboard-header {\n\n    width: 100%;\n\n    box-sizing: border-box;\n\n    padding: 22px 28px;\n\n    border-radius: 24px;\n\n    color: white;\n\n    background:\n        linear-gradient(\n            135deg,\n            #0b1220 0%,\n            #172554 55%,\n            #1d4ed8 100%\n        );\n\n    box-shadow:\n        0 12px 34px\n        rgba(15,23,42,0.20);\n\n    position: relative;\n\n    overflow: hidden;\n}\n\n\n/* brilho decorativo */\n\n.dashboard-header::after {\n\n    content: \"\";\n\n    position: absolute;\n\n    width: 240px;\n    height: 240px;\n\n    right: -80px;\n    top: -120px;\n\n    background:\n        rgba(96,165,250,0.18);\n\n    border-radius: 50%;\n\n}\n\n\n/* conteúdo */\n\n.header-content {\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content:\n        space-between;\n\n    gap: 30px;\n\n    position: relative;\n\n    z-index: 2;\n}\n\n\n/* texto */\n\n.header-text {\n\n    min-width: 0;\n\n    flex: 1;\n}\n\n\n.dashboard-title {\n\n    font-size: 30px;\n\n    font-weight: 850;\n\n    letter-spacing: 0.4px;\n\n    line-height: 1.15;\n}\n\n\n.dashboard-subtitle {\n\n    margin-top: 8px;\n\n    font-size: 15px;\n\n    font-weight: 500;\n\n    opacity: 0.82;\n}\n\n\n/* relógio */\n\n.clock-box {\n\n    min-width: 175px;\n\n    padding-left: 22px;\n\n    border-left:\n        1px solid\n        rgba(255,255,255,0.22);\n\n    text-align: right;\n}\n\n\n.clock-label {\n\n    font-size: 10px;\n\n    font-weight: 700;\n\n    letter-spacing: 1.2px;\n\n    opacity: 0.65;\n\n    margin-bottom: 3px;\n}\n\n\n.clock-time {\n\n    font-size: 28px;\n\n    font-weight: 800;\n\n    letter-spacing: 1px;\n\n    line-height: 1.1;\n}\n\n\n.clock-date {\n\n    margin-top: 5px;\n\n    font-size: 12px;\n\n    font-weight: 500;\n\n    opacity: 0.72;\n\n    text-transform: capitalize;\n}\n\n\n/* responsivo */\n\n@media (max-width: 700px) {\n\n    .header-content {\n\n        flex-direction: column;\n\n        align-items: flex-start;\n\n    }\n\n    .clock-box {\n\n        width: 100%;\n\n        min-width: 0;\n\n        padding-left: 0;\n\n        padding-top: 12px;\n\n        border-left: none;\n\n        border-top:\n            1px solid\n            rgba(255,255,255,0.22);\n\n        text-align: left;\n    }\n\n}\n\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 580,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "de2e7b2001fb6941",
+        "type": "ui-chart",
+        "z": "f335b0663cd58aa3",
+        "group": "ebc11f27de54d070",
+        "name": "Histórico da Temperatura",
+        "label": "Histórico da Temperatura",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Hora",
+        "xAxisProperty": "x",
+        "xAxisPropertyType": "property",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Temperatura (°C)",
+        "yAxisProperty": "y",
+        "yAxisPropertyType": "property",
+        "ymin": "0",
+        "ymax": "100",
+        "bins": 10,
+        "action": "replace",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "50",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "4",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 570,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "61b5b3c41b6a155c",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Carregar histórico",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "3",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "10",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 300,
+        "wires": [
+            [
+                "95db7b8999fe00be"
+            ]
+        ]
+    },
+    {
+        "id": "95db7b8999fe00be",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Buscar histórico",
+        "query": "SELECT data_hora, temperatura\nFROM leituras\nORDER BY data_hora DESC\nLIMIT 50;",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 120,
+        "y": 360,
+        "wires": [
+            [
+                "4eee6b0e6e355877"
+            ]
+        ]
+    },
+    {
+        "id": "4eee6b0e6e355877",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Preparar histórico",
+        "func": "const leituras = Array.isArray(msg.payload)\n    ? [...msg.payload]\n    : [];\n\nmsg.topic = \"Temperatura\";\nmsg.action = \"replace\";\n\nmsg.payload = leituras\n    .reverse()\n    .map(leitura => ({\n        x: new Date(leitura.data_hora).getTime(),\n        y: Number(leitura.temperatura)\n    }))\n    .filter(ponto =>\n        Number.isFinite(ponto.x) &&\n        Number.isFinite(ponto.y)\n    );\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 360,
+        "wires": [
+            [
+                "de2e7b2001fb6941",
+                "47a50f009db8e2a1"
+            ]
+        ]
+    },
+    {
+        "id": "47a50f009db8e2a1",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 2",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 580,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "5bfc3114ecea751d",
+        "type": "ui-chart",
+        "z": "f335b0663cd58aa3",
+        "group": "ebc11f27de54d070",
+        "name": "",
+        "label": "Histórico da leitura MQ-2",
+        "order": 3,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Hora",
+        "xAxisProperty": "x",
+        "xAxisPropertyType": "property",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Leitura MQ-2 (ADC)",
+        "yAxisProperty": "y",
+        "yAxisPropertyType": "property",
+        "ymin": "0",
+        "ymax": "4095",
+        "bins": 10,
+        "action": "replace",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "50",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "4",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 630,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8c4f47500184ea6f",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Carregar histórico MQ-2",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "3",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "10",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 400,
+        "wires": [
+            [
+                "0ac1cbed994b1d92"
+            ]
+        ]
+    },
+    {
+        "id": "0ac1cbed994b1d92",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Buscar histórico MQ-2",
+        "query": "SELECT data_hora, gas\nFROM leituras\nORDER BY data_hora DESC\nLIMIT 50;",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 140,
+        "y": 460,
+        "wires": [
+            [
+                "51f83361f63cadd9"
+            ]
+        ]
+    },
+    {
+        "id": "51f83361f63cadd9",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Preparar histórico MQ-2",
+        "func": "const leituras = Array.isArray(msg.payload)\n    ? [...msg.payload]\n    : [];\n\nmsg.topic = \"MQ-2\";\nmsg.action = \"replace\";\n\nmsg.payload = leituras\n    .reverse()\n    .filter(leitura =>\n        leitura.data_hora &&\n        leitura.gas !== null &&\n        leitura.gas !== undefined &&\n        Number.isFinite(Number(leitura.gas))\n    )\n    .map(leitura => ({\n        x: new Date(leitura.data_hora).getTime(),\n        y: Number(leitura.gas)\n    }))\n    .filter(ponto =>\n        Number.isFinite(ponto.x) &&\n        Number.isFinite(ponto.y)\n    );\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 460,
+        "wires": [
+            [
+                "5bfc3114ecea751d"
+            ]
+        ]
+    },
+    {
+        "id": "f65c3d1fcf082082",
+        "type": "ui-chart",
+        "z": "f335b0663cd58aa3",
+        "group": "ebc11f27de54d070",
+        "name": "",
+        "label": "Histórico da Humidade",
+        "order": 2,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Hora",
+        "xAxisProperty": "x",
+        "xAxisPropertyType": "property",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Humidade (%)",
+        "yAxisProperty": "y",
+        "yAxisPropertyType": "property",
+        "ymin": "0",
+        "ymax": "100",
+        "bins": 10,
+        "action": "replace",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "50",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "4",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 700,
+        "y": 620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dfe7a3049aa365ca",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Carregar histórico Humidade",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "3",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "10",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 540,
+        "wires": [
+            [
+                "d2f6bb638fb2459b"
+            ]
+        ]
+    },
+    {
+        "id": "d2f6bb638fb2459b",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Buscar histórico Humidade",
+        "query": "SELECT data_hora, humidade\nFROM leituras\nORDER BY data_hora DESC\nLIMIT 50;",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 440,
+        "y": 540,
+        "wires": [
+            [
+                "46b1d40c09e70ab3"
+            ]
+        ]
+    },
+    {
+        "id": "46b1d40c09e70ab3",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Preparar histórico Humidade",
+        "func": "const leituras = Array.isArray(msg.payload)\n    ? [...msg.payload]\n    : [];\n\nmsg.topic = \"Humidade\";\nmsg.action = \"replace\";\n\nmsg.payload = leituras\n    .reverse()\n    .filter(leitura =>\n        leitura.data_hora &&\n        leitura.humidade !== null &&\n        leitura.humidade !== undefined &&\n        Number.isFinite(Number(leitura.humidade))\n    )\n    .map(leitura => ({\n        x: new Date(leitura.data_hora).getTime(),\n        y: Number(leitura.humidade)\n    }))\n    .filter(ponto =>\n        Number.isFinite(ponto.x) &&\n        Number.isFinite(ponto.y)\n    );\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 700,
+        "y": 540,
+        "wires": [
+            [
+                "f65c3d1fcf082082"
+            ]
+        ]
+    },
+    {
+        "id": "5e2107b29f633107",
+        "type": "ui-table",
+        "z": "f335b0663cd58aa3",
+        "group": "fe0a3791a90bf8fc",
+        "name": "",
+        "label": "Últimos eventos",
+        "order": 1,
+        "width": "0",
+        "height": "0",
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": false,
+        "showSearch": true,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [
+            {
+                "title": "Data/Hora",
+                "key": "data_hora",
+                "keyType": "key",
+                "type": "datetime",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "Temp. (°C)",
+                "key": "temperatura",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "Humidade (%)",
+                "key": "humidade",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "MQ-2 (ADC)",
+                "key": "gas",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "Chama",
+                "key": "chama",
+                "keyType": "key",
+                "type": "tickcross",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "Estado",
+                "key": "estado",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            }
+        ],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "append",
+        "className": "",
+        "x": 480,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8c88c68813d7a7f4",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Atualizar eventos",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "5",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 600,
+        "wires": [
+            [
+                "abdec46d328286d4"
+            ]
+        ]
+    },
+    {
+        "id": "abdec46d328286d4",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Buscar eventos",
+        "query": "SELECT\n    data_hora,\n    temperatura,\n    humidade,\n    gas,\n    chama,\n    estado\nFROM leituras\nORDER BY data_hora DESC\nLIMIT 20;",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 300,
+        "y": 600,
+        "wires": [
+            [
+                "5e2107b29f633107"
+            ]
+        ]
+    },
+    {
+        "id": "b86bf090a1116983",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "",
+        "page": "c840b5f46acc692e",
+        "ui": "",
+        "name": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "/* =====================================================\n   ESTILO GERAL — VISÃO GERAL\n   ===================================================== */\n\nbody {\n    background: #eef2f7 !important;\n}\n\n/* Fundo principal do Dashboard */\n.v-main {\n    background: #eef2f7 !important;\n}\n\n/* =====================================================\n   GRUPOS\n   ===================================================== */\n\n.nrdb-ui-group {\n    background: transparent !important;\n    padding: 12px !important;\n}\n\n/* Cartão do grupo */\n.nrdb-ui-group .v-card {\n    background: #ffffff !important;\n    border-radius: 22px !important;\n    border: none !important;\n    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.10) !important;\n    overflow: hidden !important;\n}\n\n/* =====================================================\n   TÍTULOS DOS GRUPOS\n   ===================================================== */\n\n.nrdb-ui-group .v-card-title {\n    font-size: 20px !important;\n    font-weight: 700 !important;\n    padding: 18px 22px !important;\n    color: #0f172a !important;\n}\n\n/* =====================================================\n   GAUGES\n   ===================================================== */\n\n.nrdb-ui-gauge {\n    background: #ffffff !important;\n    border-radius: 20px !important;\n    padding: 10px !important;\n}\n\n/* Valor do gauge */\n.nrdb-ui-gauge-value {\n    font-weight: 800 !important;\n}\n\n/* =====================================================\n   TEXTO DOS INDICADORES\n   ===================================================== */\n\n.nrdb-ui-text {\n    background: #ffffff !important;\n    border-radius: 20px !important;\n    padding: 18px !important;\n    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08) !important;\n}\n\n/* Label */\n.nrdb-ui-text-label {\n    font-size: 15px !important;\n    font-weight: 700 !important;\n    color: #64748b !important;\n    text-transform: uppercase !important;\n    letter-spacing: 0.8px !important;\n}\n\n/* Valor */\n.nrdb-ui-text-value {\n    font-size: 30px !important;\n    font-weight: 800 !important;\n}\n\n/* =====================================================\n   CABEÇALHO / TÍTULO DO SISTEMA\n   ===================================================== */\n\n.dashboard-header {\n    background: linear-gradient(\n        135deg,\n        #0f172a,\n        #1e3a8a\n    ) !important;\n\n    color: white !important;\n    border-radius: 22px !important;\n    padding: 24px !important;\n    margin-bottom: 18px !important;\n    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.18) !important;\n}\n\n/* =====================================================\n   ESTADOS\n   ===================================================== */\n\n.nrdb-ui-text:has(.nrdb-ui-text-value) {\n    transition: all 0.25s ease !important;\n}\n\n/* =====================================================\n   NAVEGAÇÃO LATERAL\n   ===================================================== */\n\n.v-navigation-drawer {\n    background: #0f172a !important;\n}\n\n.v-navigation-drawer .v-list-item-title {\n    color: #e2e8f0 !important;\n    font-weight: 600 !important;\n}\n\n.v-navigation-drawer .v-list-item--active {\n    background: #1e3a8a !important;\n    border-radius: 12px !important;\n    margin: 4px 8px !important;\n}\n\n/* =====================================================\n   ESPAÇAMENTO GERAL\n   ===================================================== */\n\n.v-container {\n    padding: 20px !important;\n}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "page:style",
+        "className": "",
+        "x": 410,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "36654dc8391e94fb",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "",
+        "page": "a54a4c435a4069a8",
+        "ui": "",
+        "name": "Histórico",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<style>\n/* Fundo da página Histórico */\n.v-main {\n    background: #eef2f7 !important;\n}\n\n/* Grupo */\n.nrdb-ui-group {\n    background: transparent !important;\n    padding: 12px !important;\n}\n\n/* Cartão do grupo */\n.nrdb-ui-group .v-card {\n    background: #ffffff !important;\n    border: none !important;\n    border-radius: 22px !important;\n    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.10) !important;\n    overflow: hidden !important;\n}\n\n/* Título do grupo */\n.nrdb-ui-group .v-card-title {\n    font-size: 22px !important;\n    font-weight: 800 !important;\n    color: #0f172a !important;\n    padding: 20px 24px !important;\n}\n\n/* Cartões dos gráficos */\n.nrdb-ui-chart {\n    background: #ffffff !important;\n    border-radius: 18px !important;\n    padding: 12px !important;\n    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06) !important;\n}\n\n/* Efeito suave nos gráficos */\n.nrdb-ui-chart:hover {\n    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.10) !important;\n    transform: translateY(-2px);\n    transition: all 0.2s ease;\n}\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "page:style",
+        "className": "",
+        "x": 80,
+        "y": 640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ec4d24ad12c14c90",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "",
+        "page": "3fd043a15c6ef4cb",
+        "ui": "",
+        "name": "Eventos",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": ".v-main {\n    background: #eef2f7 !important;\n}\n\n/* Grupo principal */\n.nrdb-ui-group {\n    background: transparent !important;\n    padding: 14px !important;\n}\n\n.nrdb-ui-group .v-card {\n    background: #ffffff !important;\n    border: none !important;\n    border-radius: 22px !important;\n    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.10) !important;\n    overflow: hidden !important;\n}\n\n/* Título do grupo */\n.nrdb-ui-group .v-card-title {\n    font-size: 22px !important;\n    font-weight: 800 !important;\n    color: #0f172a !important;\n    padding: 20px 24px !important;\n}\n\n/* Tabela */\n.nrdb-ui-table {\n    background: #ffffff !important;\n    border-radius: 18px !important;\n    overflow: hidden !important;\n    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06) !important;\n}\n\n/* Cabeçalho da tabela */\n.nrdb-ui-table thead {\n    background: #0f172a !important;\n}\n\n.nrdb-ui-table thead th {\n    color: #ffffff !important;\n    font-weight: 700 !important;\n    font-size: 14px !important;\n    text-transform: uppercase !important;\n    letter-spacing: 0.4px !important;\n}\n\n/* Linhas */\n.nrdb-ui-table tbody tr:nth-child(even) {\n    background: #f8fafc !important;\n}\n\n.nrdb-ui-table tbody tr:hover {\n    background: #eef2ff !important;\n}\n\n/* Células */\n.nrdb-ui-table tbody td {\n    font-size: 14px !important;\n    color: #334155 !important;\n}\n\n/* =====================================================\n   EVENTOS - PESQUISA FIXA + TABELA COM ROLAGEM\n   ===================================================== */\n\n/* Mantém o grupo de Eventos como referência */\n.eventos-fixo {\n    position: relative;\n}\n\n/* Área da tabela */\n.eventos-fixo .nrdb-ui-table {\n    max-height: 620px !important;\n    overflow-y: auto !important;\n}\n\n/* Pesquisa do ui-table */\n.eventos-fixo .v-data-table-header,\n.eventos-fixo .v-data-table__top {\n    position: sticky !important;\n    top: 0 !important;\n    z-index: 20 !important;\n    background: #ffffff !important;\n}\n\n/* Cabeçalho das colunas */\n.eventos-fixo .v-data-table-header th {\n    position: sticky !important;\n    top: 64px !important;\n    z-index: 15 !important;\n    background: #0f172a !important;\n    color: #ffffff !important;\n}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "page:style",
+        "className": "",
+        "x": 80,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7989fa8a01762270",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "",
+        "page": "",
+        "ui": "ec5b3b73aaecab44",
+        "name": "global",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "/* =====================================================\n   FUNDO GLOBAL\n   ===================================================== */\n\nhtml,\nbody {\n    background:\n        radial-gradient(\n            circle at 10% 0%,\n            rgba(37, 99, 235, 0.10),\n            transparent 28%\n        ),\n        radial-gradient(\n            circle at 90% 100%,\n            rgba(30, 58, 138, 0.08),\n            transparent 30%\n        ),\n        #eef2f7 !important;\n}\n\n.v-main {\n    background:\n        radial-gradient(\n            circle at 12% 8%,\n            rgba(59, 130, 246, 0.08),\n            transparent 28%\n        ),\n        radial-gradient(\n            circle at 88% 88%,\n            rgba(15, 23, 42, 0.06),\n            transparent 30%\n        ),\n        #eef2f7 !important;\n}\n\n\n/* =====================================================\n   CONTEÚDO\n   ===================================================== */\n\n.v-main .v-container {\n    padding: 18px !important;\n}\n\n\n/* =====================================================\n   GRUPOS\n   ===================================================== */\n\n.nrdb-ui-group {\n    background: transparent !important;\n    padding: 10px !important;\n}\n\n.nrdb-ui-group .v-card {\n    background: rgba(255,255,255,0.96) !important;\n    border: 1px solid rgba(255,255,255,0.85) !important;\n    border-radius: 24px !important;\n\n    box-shadow:\n        0 10px 30px rgba(15,23,42,0.08),\n        0 2px 8px rgba(15,23,42,0.04) !important;\n}\n\n\n/* =====================================================\n   TÍTULOS DOS GRUPOS\n   ===================================================== */\n\n.nrdb-ui-group .v-card-title {\n    color: #0f172a !important;\n    font-size: 20px !important;\n    font-weight: 800 !important;\n    letter-spacing: 0.2px !important;\n}\n\n\n/* =====================================================\n   BARRA LATERAL\n   ===================================================== */\n\n.v-navigation-drawer {\n    background:\n        linear-gradient(\n            180deg,\n            #0b1220 0%,\n            #101a31 100%\n        ) !important;\n\n    color: #ffffff !important;\n\n    box-shadow:\n        6px 0 24px rgba(15,23,42,0.14) !important;\n}\n\n.v-navigation-drawer .v-list-item {\n    margin: 5px 9px !important;\n    border-radius: 13px !important;\n\n    transition:\n        background 0.2s ease,\n        transform 0.2s ease !important;\n}\n\n.v-navigation-drawer .v-list-item-title {\n    color: #dbeafe !important;\n    font-weight: 600 !important;\n}\n\n.v-navigation-drawer .v-icon {\n    color: #93c5fd !important;\n}\n\n.v-navigation-drawer .v-list-item--active {\n    background:\n        linear-gradient(\n            135deg,\n            #2563eb,\n            #1d4ed8\n        ) !important;\n\n    box-shadow:\n        0 6px 16px rgba(37,99,235,0.28) !important;\n}\n\n.v-navigation-drawer .v-list-item--active .v-list-item-title,\n.v-navigation-drawer .v-list-item--active .v-icon {\n    color: #ffffff !important;\n}\n\n\n/* =====================================================\n   BARRA SUPERIOR\n   ===================================================== */\n\n.v-app-bar {\n    background:\n        linear-gradient(\n            135deg,\n            #0f172a,\n            #1e3a8a\n        ) !important;\n\n    color: #ffffff !important;\n\n    border-bottom: none !important;\n\n    box-shadow:\n        0 5px 18px rgba(15,23,42,0.16) !important;\n}\n\n.v-app-bar .v-toolbar-title {\n    color: #ffffff !important;\n    font-weight: 800 !important;\n}\n\n.v-app-bar .v-icon {\n    color: #ffffff !important;\n}\n\n\n/* =====================================================\n   SCROLLBAR\n   ===================================================== */\n\n::-webkit-scrollbar {\n    width: 8px;\n    height: 8px;\n}\n\n::-webkit-scrollbar-track {\n    background: #e2e8f0;\n}\n\n::-webkit-scrollbar-thumb {\n    background: #94a3b8;\n    border-radius: 10px;\n}\n\n::-webkit-scrollbar-thumb:hover {\n    background: #64748b;\n}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "site:style",
+        "className": "",
+        "x": 70,
+        "y": 720,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7ca59774e0341da0",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 840,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "6708ea5e32d50888",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Última leitura por sala",
+        "query": "SELECT\n    s.id AS sala_id,\n    s.nome AS sala,\n    l.data_hora,\n    l.temperatura,\n    l.humidade,\n    l.gas,\n    l.chama,\n    l.estado,\n    l.timestamp_deteccao_ms,\n    l.timestamp_publicacao_ms,\n    l.timestamp_rececao_nodered_ms,\n    l.tempo_desde_deteccao_ms,\n    l.tempo_aquisicao_classificacao_ms,\n    l.relogio_sincronizado\nFROM salas s\nLEFT JOIN LATERAL (\n    SELECT\n        data_hora,\n        temperatura,\n        humidade,\n        gas,\n        chama,\n        estado,\n        timestamp_deteccao_ms,\n        timestamp_publicacao_ms,\n        timestamp_rececao_nodered_ms,\n        tempo_desde_deteccao_ms,\n        tempo_aquisicao_classificacao_ms,\n        relogio_sincronizado\n    FROM leituras\n    WHERE leituras.sala_id = s.id\n    ORDER BY data_hora DESC\n    LIMIT 1\n) l ON TRUE\nWHERE s.ativa = TRUE\nORDER BY s.id;",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 600,
+        "y": 20,
+        "wires": [
+            [
+                "77d2ecfa774517e7",
+                "48746fbbce198585"
+            ]
+        ]
+    },
+    {
+        "id": "7dcca4b30357a163",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Atualizar salas",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.5",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 20,
+        "wires": [
+            [
+                "5a09dbb01a7f3820"
+            ]
+        ]
+    },
+    {
+        "id": "77d2ecfa774517e7",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 820,
+        "y": 20,
+        "wires": []
+    },
+    {
+        "id": "5a09dbb01a7f3820",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Limpar parâmetros",
+        "func": "delete msg.params;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 350,
+        "y": 20,
+        "wires": [
+            [
+                "6708ea5e32d50888"
+            ]
+        ]
+    },
+    {
+        "id": "48746fbbce198585",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Preparar salas",
+        "func": "\nconst salas = Array.isArray(msg.payload)\n    ? msg.payload\n    : [];\n\nconst agora = Date.now();\n\nmsg.payload = salas.map(sala => {\n\n    const dataHora = sala.data_hora\n        ? new Date(sala.data_hora).getTime()\n        : NaN;\n\n    const temLeitura =\n        Number.isFinite(dataHora) &&\n        (\n            sala.temperatura !== null ||\n            sala.humidade !== null ||\n            sala.gas !== null\n        );\n\n    let conexao = \"SEM DADOS\";\n    let idadeSegundos = null;\n\n    if (temLeitura) {\n\n        idadeSegundos = Math.max(\n            0,\n            Math.floor((agora - dataHora) / 1000)\n        );\n\n        if (idadeSegundos <= 15) {\n            conexao = \"ONLINE\";\n        } else if (idadeSegundos <= 30) {\n            conexao = \"ATRASADA\";\n        } else {\n            conexao = \"OFFLINE\";\n        }\n    }\n\n    return {\n        sala_id: sala.sala_id,\n        nome: sala.sala,\n        temperatura: sala.temperatura,\n        humidade: sala.humidade,\n        gas: sala.gas,\n        chama: sala.chama,\n        estado: sala.estado,\n        data_hora: sala.data_hora,\n\n        // Timestamps preservados da base de dados\n        timestamp_deteccao_ms: sala.timestamp_deteccao_ms,\n        timestamp_publicacao_ms: sala.timestamp_publicacao_ms,\n        timestamp_rececao_nodered_ms: sala.timestamp_rececao_nodered_ms,\n\n        // Métricas adicionais do ESP32\n        tempo_desde_deteccao_ms: sala.tempo_desde_deteccao_ms,\n        tempo_aquisicao_classificacao_ms:\n            sala.tempo_aquisicao_classificacao_ms,\n        relogio_sincronizado: sala.relogio_sincronizado,\n\n        // Estado da comunicação — mantém a lógica original\n        conexao: conexao,\n        idade_segundos: idadeSegundos\n    };\n});\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 120,
+        "y": 80,
+        "wires": [
+            [
+                "1fbc459e13e89985",
+                "aa8dab5e6d284b07",
+                "aaf0b927fa347e9b",
+                "b7f129844a9b2796",
+                "a41fe104bc8b2f47",
+                "81c3e7c7673fd48d",
+                "70e1cd48873024ed"
+            ]
+        ]
+    },
+    {
+        "id": "1fbc459e13e89985",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 340,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "aa8dab5e6d284b07",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "a56352d289fe47e3",
+        "page": "",
+        "ui": "",
+        "name": "Salas Monitoradas",
+        "order": 2,
+        "width": "12",
+        "height": "6",
+        "head": "",
+        "format": "<template>\n    <div class=\"rooms-grid\">\n\n        <div\n            v-for=\"sala in salas\"\n            :key=\"sala.sala_id\"\n            class=\"room-card\"\n            :class=\"estadoClasse(sala.estado)\"\n        >\n\n            <!-- Cabeçalho da sala -->\n            <div class=\"room-header\">\n\n                <div>\n                    <div class=\"room-name\">\n                        {{ sala.nome }}\n                    </div>\n\n                    <!-- Estado do incêndio -->\n                    <div class=\"room-status\">\n                        {{ textoEstado(sala.estado) }}\n                    </div>\n\n                    <!-- Última atualização -->\n                    <div class=\"room-update\">\n                        {{ ultimaAtualizacao(sala.data_hora) }}\n                    </div>\n\n                    <!-- Estado da comunicação -->\n                    <div\n                        class=\"connection-status\"\n                        :class=\"conexaoClasse(sala.conexao)\"\n                    >\n                        <span class=\"connection-dot\"></span>\n                        {{ textoConexao(sala.conexao) }}\n                    </div>\n\n                </div>\n\n                <!-- Indicador visual do risco -->\n                <div class=\"room-indicator\">\n                    {{ iconeEstado(sala.estado) }}\n                </div>\n\n            </div>\n\n\n            <!-- Dados dos sensores -->\n            <div class=\"room-data\">\n\n                <!-- Temperatura -->\n                <div class=\"data-item\">\n                    <span>Temperatura</span>\n                    <strong>\n                        {{ valor(sala.temperatura, \"°C\") }}\n                    </strong>\n                </div>\n\n                <!-- Humidade -->\n                <div class=\"data-item\">\n                    <span>Humidade</span>\n                    <strong>\n                        {{ valor(sala.humidade, \"%\") }}\n                    </strong>\n                </div>\n\n                <!-- MQ-2 -->\n                <div class=\"data-item\">\n                    <span>MQ-2</span>\n                    <strong>\n                        {{ valor(sala.gas, \"\") }}\n                    </strong>\n                </div>\n\n                <!-- Chama -->\n                <div class=\"data-item\">\n                    <span>Chama</span>\n                    <strong>\n                        {{\n                            sala.temperatura === null ||\n                            sala.temperatura === undefined\n                            ? \"— SEM DADOS\"\n                            : (\n                                sala.chama === true\n                                ? \"🔥 DETECTADA\"\n                                : \"✓ NÃO DETECTADA\"\n                            )\n                        }}\n                    </strong>\n                </div>\n\n            </div>\n\n        </div>\n    </div>\n</template>\n\n\n<script>\nexport default {\n\n    data() {\n        return {\n            salas: []\n        }\n    },\n\n    watch: {\n\n        msg: {\n            deep: true,\n\n            handler(msg) {\n                if (msg && Array.isArray(msg.payload)) {\n                    this.salas = msg.payload\n                }\n            }\n        }\n\n    },\n\n    methods: {\n\n        /* =====================================\n           FORMATAR VALORES\n           ===================================== */\n\n        valor(valor, unidade) {\n\n            if (valor === null || valor === undefined) {\n                return \"--\"\n            }\n\n            return `${valor} ${unidade}`.trim()\n        },\n\n\n        /* =====================================\n           TEXTO DO ESTADO DO INCÊNDIO\n           ===================================== */\n\n        textoEstado(estado) {\n\n            if (!estado) {\n                return \"SEM DADOS\"\n            }\n\n            return estado\n        },\n\n\n        /* =====================================\n           ÚLTIMA ATUALIZAÇÃO\n           ===================================== */\n\n        ultimaAtualizacao(dataHora) {\n\n            if (!dataHora) {\n                return \"Última atualização: --\"\n            }\n\n            const data = new Date(dataHora)\n\n            if (isNaN(data.getTime())) {\n                return \"Última atualização: --\"\n            }\n\n            return \"Última atualização: \" +\n                data.toLocaleTimeString(\"pt-PT\", {\n                    hour: \"2-digit\",\n                    minute: \"2-digit\",\n                    second: \"2-digit\"\n                })\n        },\n\n\n        /* =====================================\n           TEXTO DA COMUNICAÇÃO\n           ===================================== */\n\n        textoConexao(conexao) {\n\n            if (conexao === \"ONLINE\") {\n                return \"ONLINE\"\n            }\n\n            if (conexao === \"ATRASADA\") {\n                return \"COMUNICAÇÃO ATRASADA\"\n            }\n\n            if (conexao === \"OFFLINE\") {\n                return \"OFFLINE\"\n            }\n\n            return \"SEM DADOS\"\n        },\n\n\n        /* =====================================\n           CLASSE VISUAL DA COMUNICAÇÃO\n           ===================================== */\n\n        conexaoClasse(conexao) {\n\n            if (conexao === \"ONLINE\") {\n                return \"connection-online\"\n            }\n\n            if (conexao === \"ATRASADA\") {\n                return \"connection-delayed\"\n            }\n\n            if (conexao === \"OFFLINE\") {\n                return \"connection-offline\"\n            }\n\n            return \"connection-nodata\"\n        },\n\n\n        /* =====================================\n           ÍCONE DO ESTADO DO INCÊNDIO\n           ===================================== */\n\n        iconeEstado(estado) {\n\n            if (estado === \"PERIGO\") {\n                return \"🔥\"\n            }\n\n            if (estado === \"ALERTA\") {\n                return \"⚠\"\n            }\n\n            if (estado === \"ATENCAO\") {\n                return \"●\"\n            }\n\n            if (!estado) {\n                return \"○\"\n            }\n\n            return \"✓\"\n        },\n\n\n        /* =====================================\n           CLASSE VISUAL DO ESTADO DO INCÊNDIO\n           ===================================== */\n\n        estadoClasse(estado) {\n\n            if (estado === \"PERIGO\") {\n                return \"danger\"\n            }\n\n            if (estado === \"ALERTA\") {\n                return \"warning\"\n            }\n\n            if (estado === \"ATENCAO\") {\n                return \"attention\"\n            }\n\n            if (!estado) {\n                return \"nodata\"\n            }\n\n            return \"normal\"\n        }\n\n    }\n}\n</script>\n\n\n<style>\n\n/* =========================================\n   GRELHA DAS SALAS\n   ========================================= */\n\n.rooms-grid {\n    display: grid;\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 18px;\n    width: 100%;\n    padding: 8px;\n    box-sizing: border-box;\n}\n\n\n/* =========================================\n   CARTÃO DA SALA\n   ========================================= */\n\n.room-card {\n    min-height: 220px;\n    border-radius: 22px;\n    padding: 22px;\n\n    background: linear-gradient(\n        145deg,\n        #ffffff,\n        #f8fafc\n    );\n\n    border: 1px solid #e2e8f0;\n\n    box-shadow:\n        0 10px 28px rgba(15, 23, 42, 0.09);\n\n    transition:\n        transform 0.25s ease,\n        box-shadow 0.25s ease;\n}\n\n\n/* Efeito ao passar o rato */\n\n.room-card:hover {\n    transform: translateY(-4px);\n\n    box-shadow:\n        0 16px 34px rgba(15, 23, 42, 0.14);\n}\n\n\n/* =========================================\n   CABEÇALHO\n   ========================================= */\n\n.room-header {\n    display: flex;\n    justify-content: space-between;\n    align-items: flex-start;\n    gap: 15px;\n\n    padding-bottom: 16px;\n\n    border-bottom: 1px solid #e2e8f0;\n}\n\n\n/* Nome da sala */\n\n.room-name {\n    font-size: 22px;\n    font-weight: 800;\n    color: #0f172a;\n}\n\n\n/* Estado do incêndio */\n\n.room-status {\n    margin-top: 4px;\n    font-size: 13px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.6px;\n}\n\n\n/* Última atualização */\n\n.room-update {\n    margin-top: 5px;\n    font-size: 11px;\n    font-weight: 600;\n    color: #94a3b8;\n    letter-spacing: 0.2px;\n}\n\n\n/* =========================================\n   ESTADO DA COMUNICAÇÃO\n   ========================================= */\n\n.connection-status {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n\n    margin-top: 6px;\n\n    font-size: 10px;\n    font-weight: 800;\n    letter-spacing: 0.5px;\n}\n\n\n/* Ponto indicador */\n\n.connection-dot {\n    width: 7px;\n    height: 7px;\n    border-radius: 50%;\n    background: currentColor;\n    flex-shrink: 0;\n}\n\n\n/* ONLINE — verde */\n\n.connection-online {\n    color: #15803d;\n}\n\n\n/* COMUNICAÇÃO ATRASADA — amarelo/laranja */\n\n.connection-delayed {\n    color: #d97706;\n}\n\n\n/* OFFLINE — vermelho */\n\n.connection-offline {\n    color: #dc2626;\n}\n\n\n/* SEM DADOS — cinzento */\n\n.connection-nodata {\n    color: #64748b;\n}\n\n\n/* =========================================\n   INDICADOR DO ESTADO DO INCÊNDIO\n   ========================================= */\n\n.room-indicator {\n    width: 42px;\n    height: 42px;\n\n    display: flex;\n    align-items: center;\n    justify-content: center;\n\n    border-radius: 12px;\n    font-size: 21px;\n}\n\n\n/* =========================================\n   DADOS DOS SENSORES\n   ========================================= */\n\n.room-data {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 15px;\n    margin-top: 18px;\n}\n\n\n.data-item {\n    display: flex;\n    flex-direction: column;\n    gap: 5px;\n}\n\n\n.data-item span {\n    font-size: 12px;\n    font-weight: 600;\n    color: #64748b;\n    text-transform: uppercase;\n}\n\n\n.data-item strong {\n    font-size: 16px;\n    font-weight: 800;\n    color: #0f172a;\n}\n\n\n/* =========================================\n   ESTADO NORMAL\n   ========================================= */\n\n.room-card.normal {\n    border-left: 5px solid #22c55e;\n}\n\n.room-card.normal .room-status,\n.room-card.normal .room-indicator {\n    color: #16a34a;\n}\n\n.room-card.normal .room-indicator {\n    background: #dcfce7;\n}\n\n\n/* =========================================\n   ATENÇÃO\n   ========================================= */\n\n.room-card.attention {\n    border-left: 5px solid #eab308;\n}\n\n.room-card.attention .room-status,\n.room-card.attention .room-indicator {\n    color: #ca8a04;\n}\n\n.room-card.attention .room-indicator {\n    background: #fef9c3;\n}\n\n\n/* =========================================\n   ALERTA\n   ========================================= */\n\n.room-card.warning {\n    border-left: 5px solid #f59e0b;\n}\n\n.room-card.warning .room-status,\n.room-card.warning .room-indicator {\n    color: #d97706;\n}\n\n.room-card.warning .room-indicator {\n    background: #ffedd5;\n}\n\n\n/* =========================================\n   PERIGO\n   ========================================= */\n\n.room-card.danger {\n    border-left: 5px solid #ef4444;\n\n    background: linear-gradient(\n        145deg,\n        #fff1f2,\n        #ffffff\n    );\n}\n\n.room-card.danger .room-status,\n.room-card.danger .room-indicator {\n    color: #dc2626;\n}\n\n.room-card.danger .room-indicator {\n    background: #fee2e2;\n}\n\n\n/* =========================================\n   SEM DADOS\n   ========================================= */\n\n.room-card.nodata {\n    border-left: 5px solid #94a3b8;\n    opacity: 0.82;\n}\n\n.room-card.nodata .room-status,\n.room-card.nodata .room-indicator {\n    color: #64748b;\n}\n\n.room-card.nodata .room-indicator {\n    background: #f1f5f9;\n}\n\n\n/* =========================================\n   RESPONSIVIDADE\n   ========================================= */\n\n@media (max-width: 900px) {\n    .rooms-grid {\n        grid-template-columns: 1fr;\n    }\n}\n\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 370,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "43cdfefb9cad4aa0",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Teste do sistema de monitorização",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "3",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.5",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 340,
+        "y": 680,
+        "wires": [
+            [
+                "b1a20773f4fa5ca6"
+            ]
+        ]
+    },
+    {
+        "id": "ff8b046c6c452cbf",
+        "type": "telegram sender",
+        "z": "f335b0663cd58aa3",
+        "name": "IMETRO Incêndio",
+        "bot": "034f4ca3ba4d119d",
+        "haserroroutput": true,
+        "outputs": 2,
+        "x": 630,
+        "y": 720,
+        "wires": [
+            [
+                "dc8a8c9b92698753",
+                "f1f9f5a4265092a5"
+            ],
+            [
+                "b955917712cfdf52"
+            ]
+        ]
+    },
+    {
+        "id": "01c12790e019da9f",
+        "type": "telegram receiver",
+        "z": "f335b0663cd58aa3",
+        "name": "",
+        "bot": "034f4ca3ba4d119d",
+        "saveDataDir": "",
+        "filterCommands": false,
+        "hasinput": false,
+        "inputs": 0,
+        "handleallupdates": false,
+        "handleprocessupdates": false,
+        "x": 590,
+        "y": 860,
+        "wires": [
+            [
+                "a331e119d7f1fa7d"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "a331e119d7f1fa7d",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 6",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 700,
+        "y": 920,
+        "wires": []
+    },
+    {
+        "id": "b1a20773f4fa5ca6",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Preparar mensagem Telegram",
+        "func": "msg.payload = {\n    chatId: 6020350723,\n    type: \"message\",\n    content: \"✅ Teste do Sistema de Monitorização de Incêndios - IMETRO\\n\\nO canal Telegram está funcionando corretamente.\"\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "aaf0b927fa347e9b",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Verificar alertas Telegram",
+        "func": "\n/* =================================================\n   IMETRO — ALERTAS PROFISSIONAIS DO TELEGRAM\n   Instrumentação temporal para o TCC.\n   Proteção contra notificações repetidas por episódio.\n   ================================================= */\n\nconst salas = Array.isArray(msg.payload) ? msg.payload : [];\nif (salas.length === 0) return null;\n\nconst chatId = 6020350723;\n\nconst CHAVE_ESTADOS = \"imetro_estadosTelegramProfissional\";\nconst CHAVE_EPISODIOS_ENVIADOS = \"imetro_episodiosTelegramEnviados\";\n\n// Usar a mesma memória para ler e guardar os estados.\n// Isto corrige a inconsistência anterior entre flow.get()\n// e context.set().\nconst estadosAnteriores = context.get(CHAVE_ESTADOS) || {};\nconst episodiosEnviados =\n    context.get(CHAVE_EPISODIOS_ENVIADOS) || {};\n\nconst mensagens = [];\n\n// =================================================\n// FUNÇÕES AUXILIARES\n// =================================================\n\nfunction normalizar(valor) {\n    return String(valor ?? \"\")\n        .normalize(\"NFD\")\n        .replace(/[\\u0300-\\u036f]/g, \"\")\n        .trim()\n        .toUpperCase();\n}\n\nfunction chamaDetetada(valor) {\n    if (valor === true || valor === 1) return true;\n\n    const texto = String(valor ?? \"\")\n        .trim()\n        .toLowerCase();\n\n    return [\n        \"1\", \"true\", \"sim\", \"yes\",\n        \"detetada\", \"detectada\"\n    ].includes(texto);\n}\n\nfunction formatarNumero(valor) {\n    if (valor === null || valor === undefined || valor === \"\") {\n        return \"--\";\n    }\n\n    const numero = Number(valor);\n\n    return Number.isFinite(numero)\n        ? numero.toLocaleString(\"pt-PT\", {\n            maximumFractionDigits: 2,\n            useGrouping: false\n        })\n        : String(valor);\n}\n\nfunction formatarData(valor) {\n    if (!valor) return \"Não disponível\";\n\n    const data = new Date(valor);\n\n    if (Number.isNaN(data.getTime())) {\n        return \"Não disponível\";\n    }\n\n    return data.toLocaleString(\"pt-PT\", {\n        timeZone: \"Africa/Luanda\",\n        day: \"2-digit\",\n        month: \"2-digit\",\n        year: \"numeric\",\n        hour: \"2-digit\",\n        minute: \"2-digit\",\n        second: \"2-digit\",\n        hour12: false\n    });\n}\n\n// Converter um timestamp conhecido para epoch em milissegundos.\n// Aceita epoch em segundos, epoch em milissegundos ou data ISO.\nfunction converterTimestampMs(valor) {\n    if (\n        valor === null ||\n        valor === undefined ||\n        valor === \"\"\n    ) {\n        return null;\n    }\n\n    if (typeof valor === \"number\") {\n        if (!Number.isFinite(valor)) return null;\n\n        if (valor > 1000000000000) {\n            return Math.round(valor);\n        }\n\n        if (valor > 1000000000) {\n            return Math.round(valor * 1000);\n        }\n\n        return null;\n    }\n\n    const texto = String(valor).trim();\n\n    if (/^\\d{13}$/.test(texto)) {\n        return Number(texto);\n    }\n\n    if (/^\\d{10}$/.test(texto)) {\n        return Number(texto) * 1000;\n    }\n\n    const convertido = Date.parse(texto);\n\n    return Number.isFinite(convertido)\n        ? convertido\n        : null;\n}\n\n// =================================================\n// CRIAR MENSAGEM E REGISTAR MÉTRICAS\n// =================================================\n\nfunction criarMensagem(\n    conteudo,\n    sala,\n    tipoEvento,\n    nivel,\n    chama\n) {\n    // Instante em que a mensagem é preparada para o Telegram.\n    const timestampPreparacaoTelegramMs = Date.now();\n\n    const timestampDeteccaoESP32Ms = converterTimestampMs(\n        sala.timestamp_deteccao_ms ??\n        sala.timestampDeteccaoESP32Ms\n    );\n\n    const timestampPublicacaoESP32Ms = converterTimestampMs(\n        sala.timestamp_publicacao_ms ??\n        sala.timestampPublicacaoESP32Ms\n    );\n\n    const timestampRececaoNodeRedMs = converterTimestampMs(\n        sala.timestampRececaoNodeRedMs ??\n        sala.timestamp_rececao_nodered_ms\n    );\n\n    // A data da leitura não é necessariamente a hora da deteção.\n    const timestampLeituraBancoMs = converterTimestampMs(\n        sala.data_hora\n    );\n\n    const latenciaDeteccaoAtePreparacaoMs =\n        timestampDeteccaoESP32Ms !== null\n            ? timestampPreparacaoTelegramMs -\n            timestampDeteccaoESP32Ms\n            : null;\n\n    const latenciaPublicacaoAtePreparacaoMs =\n        timestampPublicacaoESP32Ms !== null\n            ? timestampPreparacaoTelegramMs -\n            timestampPublicacaoESP32Ms\n            : null;\n\n    const latenciaRececaoNodeRedAtePreparacaoMs =\n        timestampRececaoNodeRedMs !== null\n            ? timestampPreparacaoTelegramMs -\n            timestampRececaoNodeRedMs\n            : null;\n\n    const latenciaLeituraBancoAtePreparacaoMs =\n        timestampLeituraBancoMs !== null\n            ? timestampPreparacaoTelegramMs -\n            timestampLeituraBancoMs\n            : null;\n\n    const medicao = {\n        sala_id: sala.sala_id,\n        sala: sala.nome || sala.sala || `Sala ${sala.sala_id}`,\n        tipoEvento: tipoEvento,\n        estado: nivel,\n        chamaDetetada: chama,\n\n        timestampDeteccaoESP32Ms,\n        timestampPublicacaoESP32Ms,\n        timestampRececaoNodeRedMs,\n        timestampLeituraBancoMs,\n        timestampPreparacaoTelegramMs,\n\n        latenciaDeteccaoAtePreparacaoMs,\n        latenciaPublicacaoAtePreparacaoMs,\n        latenciaRececaoNodeRedAtePreparacaoMs,\n        latenciaLeituraBancoAtePreparacaoMs,\n\n        origemTimestampLeitura: \"data_hora do registo disponível\",\n        relogioESP32Sincronizado:\n            sala.relogio_sincronizado ??\n            sala.relogioSincronizado ??\n            null\n    };\n\n    node.warn(\n        \"IMETRO_METRICA_PREPARACAO_TELEGRAM \" +\n        JSON.stringify(medicao)\n    );\n\n    // Preservar a medição até ao nó de envio do Telegram.\n    mensagens.push({\n        payload: {\n            chatId: chatId,\n            type: \"message\",\n            content: conteudo\n        },\n        _medicaoTelegram: medicao\n    });\n}\n\n// =================================================\n// PROCESSAR AS SALAS\n// =================================================\n\nfor (const sala of salas) {\n    if (\n        !sala ||\n        sala.sala_id === null ||\n        sala.sala_id === undefined\n    ) {\n        continue;\n    }\n\n    const salaId = String(sala.sala_id);\n\n    const nomeSala =\n        sala.nome ||\n        sala.sala ||\n        `Sala ${salaId.padStart(2, \"0\")}`;\n\n    const estadoAtual = normalizar(sala.estado);\n    const chama = chamaDetetada(sala.chama);\n\n    if (!estadoAtual || estadoAtual === \"SEM DADOS\") {\n        continue;\n    }\n\n    // Recuperar o estado anteriormente processado.\n    const estadoGuardado = estadosAnteriores[salaId];\n\n    const anterior = typeof estadoGuardado === \"string\"\n        ? {\n            nivel: normalizar(estadoGuardado),\n            chama: false\n        }\n        : estadoGuardado || null;\n\n    let nivelAtual = null;\n\n    if (chama || estadoAtual === \"PERIGO\") {\n        nivelAtual = \"PERIGO\";\n    } else if (estadoAtual === \"ALERTA\") {\n        nivelAtual = \"ALERTA\";\n    }\n\n    const horaLeitura = formatarData(sala.data_hora);\n\n    const dadosSensores =\n        `📊 DADOS DOS SENSORES\\n` +\n        `🌡️ Temperatura: ${formatarNumero(sala.temperatura)} °C\\n` +\n        `💧 Humidade: ${formatarNumero(\n            sala.humidade ?? sala.umidade\n        )} %\\n` +\n        `💨 MQ-2 (valor bruto): ${formatarNumero(\n            sala.gas ?? sala.gás\n        )}\\n` +\n        `🔥 Sensor de chama: ${chama ? \"DETECTADA\" : \"Não detetada\"\n        }\\n\\n` +\n        `🕒 Data/hora da leitura: ${horaLeitura}`;\n\n    // =============================================\n    // 1. ALERTA OU PERIGO\n    // =============================================\n\n    if (nivelAtual) {\n        const houveAlteracao =\n            !anterior ||\n            anterior.nivel !== nivelAtual ||\n            Boolean(anterior.chama) !== chama;\n\n        // Identificar o episódio através do timestamp original\n        // do ESP32. O mesmo timestamp identifica o mesmo episódio.\n        const timestampDeteccaoEpisodioMs = converterTimestampMs(\n            sala.timestamp_deteccao_ms ??\n            sala.timestampDeteccaoESP32Ms\n        );\n\n        const episodioGuardado = episodiosEnviados[salaId] || null;\n\n        const mesmoEpisodio =\n            timestampDeteccaoEpisodioMs !== null &&\n            episodioGuardado !== null &&\n            Number(episodioGuardado.timestampDeteccaoESP32Ms) ===\n            timestampDeteccaoEpisodioMs;\n\n        // Um timestamp diferente indica um novo episódio.\n        const episodioNovo =\n            timestampDeteccaoEpisodioMs !== null &&\n            !mesmoEpisodio;\n\n        // PERIGO tem prioridade superior a ALERTA.\n        const prioridadeAtual =\n            nivelAtual === \"PERIGO\" ? 2 : 1;\n\n        const prioridadeGuardada = mesmoEpisodio\n            ? Number(episodioGuardado.prioridade || 0)\n            : 0;\n\n        // Não repetir o mesmo nível ou um nível inferior\n        // quando já foi preparada uma notificação para este episódio.\n        const alertaJaPreparadoNesteNivelOuSuperior =\n            mesmoEpisodio &&\n            prioridadeGuardada >= prioridadeAtual;\n\n        // Enviar perante uma alteração real do estado ou\n        // quando surge um novo episódio identificado pelo ESP32.\n        const deveNotificar =\n            (houveAlteracao || episodioNovo) &&\n            !alertaJaPreparadoNesteNivelOuSuperior;\n\n        if (deveNotificar) {\n            let mensagem;\n            let tipoEvento;\n\n            if (nivelAtual === \"PERIGO\") {\n                tipoEvento = chama\n                    ? \"CHAMA_DETETADA\"\n                    : \"PERIGO_DETETADO\";\n\n                const motivo = chama\n                    ? \"O sensor de chama indica deteção.\"\n                    : \"O sistema classificou a situação como PERIGO.\";\n\n                mensagem =\n                    `🚨 IMETRO | ALERTA CRÍTICO\\n\\n` +\n                    `SISTEMA DE MONITORIZAÇÃO DE INCÊNDIOS\\n\\n` +\n                    `📍 Local: ${nomeSala}\\n` +\n                    `🔴 Nível de prioridade: PERIGO\\n\\n` +\n                    `📝 Ocorrência: ${motivo}\\n\\n` +\n                    `${dadosSensores}\\n\\n` +\n                    `⚠️ AÇÃO RECOMENDADA\\n` +\n                    `Verificar a situação imediatamente e seguir o ` +\n                    `procedimento de segurança da instituição. ` +\n                    `Não depender apenas desta notificação.\\n\\n` +\n                    `ℹ️ A deteção automática deve ser confirmada de acordo ` +\n                    `com os procedimentos de segurança aplicáveis.\\n\\n` +\n                    `— Sistema de Monitorização de Incêndios | IMETRO`;\n            } else {\n                tipoEvento = \"ALERTA_DETETADO\";\n\n                mensagem =\n                    `⚠️ IMETRO | ALERTA DE MONITORIZAÇÃO\\n\\n` +\n                    `SISTEMA DE MONITORIZAÇÃO DE INCÊNDIOS\\n\\n` +\n                    `📍 Local: ${nomeSala}\\n` +\n                    `🟠 Nível de prioridade: ALERTA\\n\\n` +\n                    `📝 Ocorrência: O sistema sinalizou uma condição ` +\n                    `que requer verificação.\\n\\n` +\n                    `${dadosSensores}\\n\\n` +\n                    `🔎 AÇÃO RECOMENDADA\\n` +\n                    `Verificar a sala e confirmar a origem do alerta.\\n\\n` +\n                    `ℹ️ Uma leitura elevada do MQ-2, isoladamente, ` +\n                    `não confirma a existência de um incêndio.\\n\\n` +\n                    `— Sistema de Monitorização de Incêndios | IMETRO`;\n            }\n\n            const quantidadeMensagensAntes = mensagens.length;\n\n            criarMensagem(\n                mensagem,\n                sala,\n                tipoEvento,\n                nivelAtual,\n                chama\n            );\n\n            // Registar o episódio apenas se a mensagem foi preparada.\n            // Um PERIGO posterior pode elevar a prioridade no mesmo episódio.\n            if (\n                mensagens.length > quantidadeMensagensAntes &&\n                timestampDeteccaoEpisodioMs !== null\n            ) {\n                episodiosEnviados[salaId] = {\n                    timestampDeteccaoESP32Ms:\n                        timestampDeteccaoEpisodioMs,\n\n                    prioridade: Math.max(\n                        prioridadeGuardada,\n                        prioridadeAtual\n                    ),\n\n                    nivel: nivelAtual,\n                    ultimaNotificacaoPreparadaMs: Date.now()\n                };\n            }\n        }\n\n        estadosAnteriores[salaId] = {\n            nivel: nivelAtual,\n            chama: chama\n        };\n\n        continue;\n    }\n\n    // =============================================\n    // 2. RECUPERAÇÃO — APENAS QUANDO ESTÁ NORMAL\n    // =============================================\n\n    if (estadoAtual === \"NORMAL\" && !chama) {\n        const estavaEmAlerta =\n            anterior &&\n            [\"ALERTA\", \"PERIGO\"].includes(\n                normalizar(anterior.nivel)\n            );\n\n        if (estavaEmAlerta) {\n            const mensagem =\n                `✅ IMETRO | SITUAÇÃO NORMALIZADA\\n\\n` +\n                `SISTEMA DE MONITORIZAÇÃO DE INCÊNDIOS\\n\\n` +\n                `📍 Local: ${nomeSala}\\n` +\n                `🟢 Estado atual: NORMAL\\n\\n` +\n                `A leitura atual deixou de sinalizar a condição ` +\n                `de alerta anterior.\\n\\n` +\n                `${dadosSensores}\\n\\n` +\n                `🔎 RECOMENDAÇÃO\\n` +\n                `Confirmar que a situação está efetivamente resolvida ` +\n                `antes de encerrar qualquer ocorrência.\\n\\n` +\n                `— Sistema de Monitorização de Incêndios | IMETRO`;\n\n            criarMensagem(\n                mensagem,\n                sala,\n                \"RECUPERACAO_NORMAL\",\n                \"NORMAL\",\n                chama\n            );\n        }\n\n        estadosAnteriores[salaId] = {\n            nivel: \"NORMAL\",\n            chama: false\n        };\n\n        continue;\n    }\n\n    // Não transformar estados intermédios em recuperação.\n    if (\n        !anterior ||\n        ![\"ALERTA\", \"PERIGO\"].includes(\n            normalizar(anterior.nivel)\n        )\n    ) {\n        estadosAnteriores[salaId] = {\n            nivel: estadoAtual,\n            chama: chama\n        };\n    }\n}\n\n// =================================================\n// GUARDAR ESTADOS E EPISÓDIOS\n// =================================================\n\n// Usar context.get/set de forma consistente.\ncontext.set(CHAVE_ESTADOS, estadosAnteriores);\ncontext.set(CHAVE_EPISODIOS_ENVIADOS, episodiosEnviados);\n\nif (mensagens.length === 0) {\n    return null;\n}\n\n// Uma saída; pode encaminhar várias mensagens.\nreturn [mensagens];\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 170,
+        "y": 800,
+        "wires": [
+            [
+                "dc8a8c9b92698753",
+                "ff8b046c6c452cbf"
+            ]
+        ]
+    },
+    {
+        "id": "dc8a8c9b92698753",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 7",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "b7f129844a9b2796",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Controle automático da bomba",
+        "func": "const salas = Array.isArray(msg.payload)\n    ? msg.payload\n    : [];\n\nlet bombaAtiva = false;\nlet salasEmPerigo = [];\n\nfor (const sala of salas) {\n\n    if (!sala.estado) {\n        continue;\n    }\n\n    const estado = String(sala.estado).toUpperCase();\n\n    const chamaDetectada =\n        sala.chama === true;\n\n    const perigo =\n        estado === \"PERIGO\" ||\n        chamaDetectada;\n\n    if (perigo) {\n        bombaAtiva = true;\n\n        salasEmPerigo.push({\n            sala_id: sala.sala_id,\n            nome: sala.nome,\n            estado: estado,\n            chama: chamaDetectada\n        });\n    }\n}\n\nmsg.payload = {\n    bomba: bombaAtiva,\n    modo: \"AUTOMATICO\",\n    salasEmPerigo: salasEmPerigo,\n    quantidadeSalasEmPerigo: salasEmPerigo.length\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 170,
+        "y": 840,
+        "wires": [
+            [
+                "805a0bcf685068ce",
+                "563c8e2a4dc22dab",
+                "c58af8ed4d7e15d8",
+                "ed3a9e8c28a8a8ea"
+            ]
+        ]
+    },
+    {
+        "id": "805a0bcf685068ce",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 8",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 400,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "563c8e2a4dc22dab",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "6d023a50067a10d2",
+        "page": "",
+        "ui": "",
+        "name": "Combate ao Incêndio",
+        "order": 1,
+        "width": "12",
+        "height": "3",
+        "head": "",
+        "format": "<template>\n    <div\n        class=\"fire-control-card\"\n        :class=\"bombaAtiva ? 'active' : 'inactive'\"\n    >\n\n        <div class=\"fire-header\">\n\n            <div>\n                <div class=\"fire-title\">\n                    COMBATE AO INCÊNDIO\n                </div>\n\n                <div class=\"fire-subtitle\">\n                    Controle automático da bomba\n                </div>\n            </div>\n\n            <div class=\"fire-icon\">\n                {{ bombaAtiva ? \"🔥\" : \"💧\" }}\n            </div>\n\n        </div>\n\n\n        <div class=\"fire-body\">\n\n            <div class=\"fire-status\">\n\n                <span>Estado da bomba</span>\n\n                <strong>\n                    {{ bombaAtiva ? \"ATIVADA\" : \"DESATIVADA\" }}\n                </strong>\n\n            </div>\n\n\n            <div class=\"fire-mode\">\n\n                <span>Modo</span>\n\n                <strong>\n                    AUTOMÁTICO\n                </strong>\n\n            </div>\n\n\n            <div\n                class=\"fire-danger\"\n                v-if=\"salasEmPerigo.length > 0\"\n            >\n\n                <span>Salas em perigo</span>\n\n                <strong>\n                    {{ salasEmPerigo.join(\", \") }}\n                </strong>\n\n            </div>\n\n        </div>\n\n    </div>\n</template>\n\n\n<script>\nexport default {\n\n    data() {\n\n        return {\n\n            bombaAtiva: false,\n\n            salasEmPerigo: []\n\n        }\n\n    },\n\n\n    watch: {\n\n        msg: {\n\n            deep: true,\n\n            handler(msg) {\n\n                if (!msg || !msg.payload) {\n                    return\n                }\n\n\n                this.bombaAtiva =\n                    msg.payload.bomba === true\n\n\n                this.salasEmPerigo =\n                    Array.isArray(\n                        msg.payload.salasEmPerigo\n                    )\n                    ?\n                    msg.payload.salasEmPerigo.map(\n                        sala => sala.nome\n                    )\n                    :\n                    []\n\n            }\n\n        }\n\n    }\n\n}\n</script>\n\n\n<style>\n\n.fire-control-card {\n\n    border-radius: 22px;\n\n    padding: 22px;\n\n    background:\n        linear-gradient(\n            145deg,\n            #ffffff,\n            #f8fafc\n        );\n\n    border:\n        1px solid #e2e8f0;\n\n    box-shadow:\n        0 10px 28px\n        rgba(15, 23, 42, 0.09);\n\n    transition:\n        all 0.25s ease;\n\n}\n\n\n.fire-control-card.inactive {\n\n    border-left:\n        6px solid #22c55e;\n\n}\n\n\n.fire-control-card.active {\n\n    border-left:\n        6px solid #ef4444;\n\n    background:\n        linear-gradient(\n            145deg,\n            #fff1f2,\n            #ffffff\n        );\n\n    box-shadow:\n        0 10px 30px\n        rgba(239, 68, 68, 0.16);\n\n}\n\n\n/* CABEÇALHO */\n\n.fire-header {\n\n    display: flex;\n\n    justify-content:\n        space-between;\n\n    align-items:\n        center;\n\n    padding-bottom: 16px;\n\n    border-bottom:\n        1px solid #e2e8f0;\n\n}\n\n\n.fire-title {\n\n    font-size: 21px;\n\n    font-weight: 800;\n\n    color: #0f172a;\n\n}\n\n\n.fire-subtitle {\n\n    margin-top: 4px;\n\n    font-size: 13px;\n\n    font-weight: 600;\n\n    color: #64748b;\n\n}\n\n\n.fire-icon {\n\n    width: 48px;\n\n    height: 48px;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    border-radius: 14px;\n\n    font-size: 24px;\n\n    background: #f1f5f9;\n\n}\n\n\n/* CORPO */\n\n.fire-body {\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 40px;\n\n    margin-top: 18px;\n\n    flex-wrap: wrap;\n\n}\n\n\n.fire-status,\n.fire-mode,\n.fire-danger {\n\n    display: flex;\n\n    flex-direction: column;\n\n    gap: 5px;\n\n}\n\n\n.fire-status span,\n.fire-mode span,\n.fire-danger span {\n\n    font-size: 11px;\n\n    font-weight: 700;\n\n    color: #64748b;\n\n    text-transform: uppercase;\n\n    letter-spacing: 0.6px;\n\n}\n\n\n.fire-status strong {\n\n    font-size: 24px;\n\n    font-weight: 900;\n\n}\n\n\n.fire-control-card.inactive\n.fire-status strong {\n\n    color: #16a34a;\n\n}\n\n\n.fire-control-card.active\n.fire-status strong {\n\n    color: #dc2626;\n\n}\n\n\n.fire-mode strong {\n\n    font-size: 16px;\n\n    color: #334155;\n\n}\n\n\n.fire-danger strong {\n\n    font-size: 16px;\n\n    color: #dc2626;\n\n}\n\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 400,
+        "y": 900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c58af8ed4d7e15d8",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Comando da Bomba - Simulação",
+        "func": "// ============================================\n// COMANDO DA BOMBA - SIMULAÇÃO\n// Baixa tensão / protótipo\n// ============================================\n\nconst bomba = msg.payload?.bomba === true;\n\n// Saída digital simulada\nmsg.payload = bomba ? 1 : 0;\n\n// Informações auxiliares\nmsg.bomba = bomba;\nmsg.bombaEstado = bomba ? \"ATIVADA\" : \"DESATIVADA\";\nmsg.modo = \"AUTOMATICO\";\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 160,
+        "y": 940,
+        "wires": [
+            [
+                "0abf8be5af4698da"
+            ]
+        ]
+    },
+    {
+        "id": "0abf8be5af4698da",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 9",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "a41fe104bc8b2f47",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Resumo do painel",
+        "func": "const salas = Array.isArray(msg.payload)\n    ? msg.payload\n    : [];\n\nlet alertas = 0;\nlet incendios = 0;\nlet sistemaAtivo = false;\n\nfor (const sala of salas) {\n\n    // Verificar se existe uma leitura válida\n    const temDados =\n        sala.data_hora !== null &&\n        sala.data_hora !== undefined;\n\n    if (temDados) {\n        sistemaAtivo = true;\n    }\n\n    // Contar alertas\n    if (String(sala.estado || \"\").toUpperCase() === \"ALERTA\") {\n        alertas++;\n    }\n\n    // Contar incêndios/perigo\n    const perigo =\n        String(sala.estado || \"\").toUpperCase() === \"PERIGO\" ||\n        sala.chama === true;\n\n    if (perigo) {\n        incendios++;\n    }\n}\n\nmsg.payload = {\n    sistemaAtivo: sistemaAtivo,\n    sistemaEstado: sistemaAtivo\n        ? \"ATIVO\"\n        : \"SEM DADOS\",\n\n    alertas: alertas,\n\n    incendios: incendios\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 130,
+        "y": 1000,
+        "wires": [
+            [
+                "594405a1d262ea03"
+            ]
+        ]
+    },
+    {
+        "id": "594405a1d262ea03",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "18fb1c890fa29180",
+        "page": "",
+        "ui": "",
+        "name": "",
+        "order": 1,
+        "width": "12",
+        "height": "3",
+        "head": "",
+        "format": "<template>\n\n    <div class=\"summary-grid\">\n\n        <!-- =========================================\n             SISTEMA\n             ========================================= -->\n\n        <div class=\"summary-card system-card\">\n\n            <div class=\"summary-icon\">\n                ✓\n            </div>\n\n            <div class=\"summary-content\">\n\n                <div class=\"summary-label\">\n                    STATUS DO SISTEMA\n                </div>\n\n                <div class=\"summary-value\">\n                    {{ sistemaEstado }}\n                </div>\n\n                <div class=\"summary-description\">\n                    Monitorização em tempo real\n                </div>\n\n            </div>\n\n        </div>\n\n\n        <!-- =========================================\n             ALERTAS\n             ========================================= -->\n\n        <div\n            class=\"summary-card\"\n            :class=\"alertas > 0\n                ? 'alert-card'\n                : 'normal-card'\"\n        >\n\n            <div class=\"summary-icon\">\n                ⚠\n            </div>\n\n            <div class=\"summary-content\">\n\n                <div class=\"summary-label\">\n                    ALERTAS ATUAIS\n                </div>\n\n                <div class=\"summary-value\">\n                    {{ alertas }}\n                </div>\n\n                <div class=\"summary-description\">\n                    {{\n                        alertas === 1\n                        ? \"Sala em alerta\"\n                        : \"Salas em alerta\"\n                    }}\n                </div>\n\n            </div>\n\n        </div>\n\n\n        <!-- =========================================\n             INCÊNDIOS\n             ========================================= -->\n\n        <div\n            class=\"summary-card\"\n            :class=\"incendios > 0\n                ? 'danger-card'\n                : 'normal-card'\"\n        >\n\n            <div class=\"summary-icon\">\n                🔥\n            </div>\n\n            <div class=\"summary-content\">\n\n                <div class=\"summary-label\">\n                    INCÊNDIOS DETECTADOS\n                </div>\n\n                <div class=\"summary-value\">\n                    {{ incendios }}\n                </div>\n\n                <div class=\"summary-description\">\n                    {{\n                        incendios === 0\n                        ? \"Nenhum incêndio detectado\"\n                        : \"Incêndio detectado\"\n                    }}\n                </div>\n\n            </div>\n\n        </div>\n\n    </div>\n\n</template>\n\n\n<script>\n\nexport default {\n\n    data() {\n\n        return {\n\n            sistemaEstado: \"SEM DADOS\",\n\n            alertas: 0,\n\n            incendios: 0\n\n        }\n\n    },\n\n    watch: {\n\n        msg: {\n\n            deep: true,\n\n            handler(msg) {\n\n                if (!msg || !msg.payload) {\n                    return\n                }\n\n                this.sistemaEstado =\n                    msg.payload.sistemaEstado\n                    || \"SEM DADOS\"\n\n                this.alertas =\n                    Number(\n                        msg.payload.alertas || 0\n                    )\n\n                this.incendios =\n                    Number(\n                        msg.payload.incendios || 0\n                    )\n            }\n        }\n    }\n}\n\n</script>\n\n\n<style>\n\n/* =========================================\n   GRELHA\n   ========================================= */\n\n.summary-grid {\n\n    display: grid;\n\n    grid-template-columns:\n        repeat(3, minmax(0, 1fr));\n\n    gap: 18px;\n\n    width: 100%;\n\n    box-sizing: border-box;\n\n}\n\n\n/* =========================================\n   CARTÃO\n   ========================================= */\n\n.summary-card {\n\n    min-height: 120px;\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 18px;\n\n    padding: 20px 24px;\n\n    border-radius: 20px;\n\n    box-sizing: border-box;\n\n    color: white;\n\n    box-shadow:\n        0 8px 24px\n        rgba(15, 23, 42, 0.12);\n\n    transition:\n        transform 0.2s ease,\n        box-shadow 0.2s ease;\n}\n\n\n/* efeito */\n\n.summary-card:hover {\n\n    transform:\n        translateY(-3px);\n\n    box-shadow:\n        0 12px 28px\n        rgba(15, 23, 42, 0.18);\n}\n\n\n/* =========================================\n   SISTEMA\n   ========================================= */\n\n.system-card {\n\n    background:\n        linear-gradient(\n            135deg,\n            #15803d,\n            #22c55e\n        );\n}\n\n\n/* =========================================\n   NORMAL\n   ========================================= */\n\n.normal-card {\n\n    background:\n        linear-gradient(\n            135deg,\n            #15803d,\n            #22c55e\n        );\n}\n\n\n/* =========================================\n   ALERTA\n   ========================================= */\n\n.alert-card {\n\n    background:\n        linear-gradient(\n            135deg,\n            #d97706,\n            #f59e0b\n        );\n}\n\n\n/* =========================================\n   PERIGO\n   ========================================= */\n\n.danger-card {\n\n    background:\n        linear-gradient(\n            135deg,\n            #b91c1c,\n            #ef4444\n        );\n}\n\n\n/* =========================================\n   ÍCONE\n   ========================================= */\n\n.summary-icon {\n\n    width: 54px;\n\n    height: 54px;\n\n    flex-shrink: 0;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    border-radius: 16px;\n\n    background:\n        rgba(255,255,255,0.18);\n\n    font-size: 27px;\n\n    font-weight: 800;\n}\n\n\n/* =========================================\n   CONTEÚDO\n   ========================================= */\n\n.summary-content {\n\n    min-width: 0;\n\n}\n\n\n.summary-label {\n\n    font-size: 12px;\n\n    font-weight: 700;\n\n    letter-spacing: 0.8px;\n\n    text-transform: uppercase;\n\n    opacity: 0.82;\n}\n\n\n.summary-value {\n\n    margin-top: 3px;\n\n    font-size: 28px;\n\n    font-weight: 900;\n\n    line-height: 1.1;\n}\n\n\n.summary-description {\n\n    margin-top: 4px;\n\n    font-size: 12px;\n\n    font-weight: 500;\n\n    opacity: 0.82;\n}\n\n\n/* =========================================\n   RESPONSIVIDADE\n   ========================================= */\n\n@media (max-width: 900px) {\n\n    .summary-grid {\n\n        grid-template-columns:\n            1fr;\n    }\n\n}\n\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 340,
+        "y": 1000,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "81c3e7c7673fd48d",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "a56352d289fe47e3",
+        "page": "",
+        "ui": "",
+        "name": "Alertas Atuais",
+        "order": 1,
+        "width": "12",
+        "height": "7",
+        "head": "",
+        "format": "<template>\n    <div class=\"alerts-panel\">\n\n        <!-- Cabeçalho -->\n        <div class=\"alerts-header\">\n\n            <div>\n                <div class=\"alerts-title\">\n                    ALERTAS ATUAIS\n                </div>\n\n                <div class=\"alerts-subtitle\">\n                    Incidentes e comunicação das salas monitorizadas\n                </div>\n            </div>\n\n            <div\n                class=\"alerts-count\"\n                :class=\"alertas.length > 0 ? 'has-alerts' : 'no-alerts'\"\n            >\n                {{ alertas.length }}\n            </div>\n\n        </div>\n\n\n        <!-- Nenhum alerta -->\n        <div\n            v-if=\"alertas.length === 0\"\n            class=\"no-alerts-box\"\n        >\n\n            <div class=\"no-alerts-icon\">\n                ✓\n            </div>\n\n            <div>\n                <div class=\"no-alerts-title\">\n                    NENHUM ALERTA ATIVO\n                </div>\n\n                <div class=\"no-alerts-text\">\n                    Não existem alertas de incêndio nem falhas de\n                    comunicação identificadas nas salas com dados.\n                </div>\n            </div>\n\n        </div>\n\n\n        <!-- Lista de alertas -->\n        <div\n            v-else\n            class=\"alerts-list\"\n        >\n\n            <div\n                v-for=\"alerta in alertas\"\n                :key=\"alerta.sala_id + '-' + alerta.tipoAlerta\"\n                class=\"alert-item\"\n                :class=\"classeAlerta(alerta)\"\n            >\n\n                <div class=\"alert-left\">\n\n                    <div class=\"alert-icon\">\n                        {{ iconeAlerta(alerta) }}\n                    </div>\n\n                    <div class=\"alert-info\">\n\n                        <div class=\"alert-room\">\n                            {{ alerta.nome }}\n                        </div>\n\n                        <div class=\"alert-state\">\n                            {{ textoEstado(alerta) }}\n                        </div>\n\n                        <div class=\"alert-description\">\n                            {{ descricaoAlerta(alerta) }}\n                        </div>\n\n                    </div>\n\n                </div>\n\n                <div class=\"alert-time\">\n                    {{ hora(alerta.data_hora) }}\n                </div>\n\n            </div>\n\n        </div>\n\n    </div>\n</template>\n\n\n<script>\nexport default {\n\n    data() {\n        return {\n            salas: []\n        }\n    },\n\n\n    /* =====================================\n       CALCULAR ALERTAS ATIVOS\n       ===================================== */\n\n    computed: {\n\n        alertas() {\n\n            const resultados = [];\n\n            for (const sala of this.salas) {\n\n                if (!sala) {\n                    continue;\n                }\n\n                const estado = String(\n                    sala.estado || \"\"\n                ).trim().toUpperCase();\n\n                const conexao = String(\n                    sala.conexao || \"SEM DADOS\"\n                ).trim().toUpperCase();\n\n                const chamaDetectada =\n                    sala.chama === true ||\n                    sala.chama === 1 ||\n                    sala.chama === \"1\" ||\n                    sala.chama === \"true\";\n\n                /* -----------------------------\n                   ALERTAS DE INCÊNDIO\n                   ----------------------------- */\n\n                if (\n                    estado === \"ALERTA\" ||\n                    estado === \"PERIGO\" ||\n                    chamaDetectada\n                ) {\n\n                    resultados.push({\n                        ...sala,\n                        tipoAlerta: \"incendio\"\n                    });\n                }\n\n\n                /* -----------------------------\n                   FALHAS DE COMUNICAÇÃO\n                   ----------------------------- */\n\n                if (\n                    conexao === \"ATRASADA\" ||\n                    conexao === \"OFFLINE\"\n                ) {\n\n                    resultados.push({\n                        ...sala,\n                        tipoAlerta: \"comunicacao\",\n                        conexao: conexao\n                    });\n                }\n\n            }\n\n            return resultados;\n        }\n\n    },\n\n\n    /* =====================================\n       RECEBER AS SALAS DO NODE-RED\n       ===================================== */\n\n    watch: {\n\n        msg: {\n\n            deep: true,\n\n            handler(msg) {\n\n                if (\n                    msg &&\n                    Array.isArray(msg.payload)\n                ) {\n\n                    this.salas = msg.payload;\n\n                }\n\n            }\n\n        }\n\n    },\n\n\n    methods: {\n\n        /* =====================================\n           DESCRIÇÃO DO ALERTA\n           ===================================== */\n\n        descricaoAlerta(sala) {\n\n            /* Alertas de comunicação */\n\n            if (sala.tipoAlerta === \"comunicacao\") {\n\n                if (sala.conexao === \"OFFLINE\") {\n\n                    return \"Sem comunicação recente com esta sala\";\n\n                }\n\n                if (sala.conexao === \"ATRASADA\") {\n\n                    return \"A última leitura está atrasada\";\n\n                }\n\n                return \"Verificar comunicação da sala\";\n            }\n\n\n            /* Alertas de incêndio */\n\n            const chamaDetectada =\n                sala.chama === true ||\n                sala.chama === 1 ||\n                sala.chama === \"1\" ||\n                sala.chama === \"true\";\n\n            if (chamaDetectada) {\n\n                return \"Chama detectada\";\n\n            }\n\n\n            const estado = String(\n                sala.estado || \"\"\n            ).trim().toUpperCase();\n\n\n            if (estado === \"PERIGO\") {\n\n                return \"Situação de perigo\";\n\n            }\n\n\n            if (\n                sala.gas !== null &&\n                sala.gas !== undefined &&\n                Number(sala.gas) >= 500\n            ) {\n\n                return \"Nível de gás elevado\";\n\n            }\n\n\n            if (\n                sala.temperatura !== null &&\n                sala.temperatura !== undefined &&\n                Number(sala.temperatura) >= 60\n            ) {\n\n                return \"Temperatura elevada\";\n\n            }\n\n\n            return \"Condição de alerta\";\n\n        },\n\n\n        /* =====================================\n           ÍCONE DO ALERTA\n           ===================================== */\n\n        iconeAlerta(sala) {\n\n            if (sala.tipoAlerta === \"comunicacao\") {\n\n                return \"📡\";\n\n            }\n\n\n            const chamaDetectada =\n                sala.chama === true ||\n                sala.chama === 1 ||\n                sala.chama === \"1\" ||\n                sala.chama === \"true\";\n\n            const estado = String(\n                sala.estado || \"\"\n            ).trim().toUpperCase();\n\n\n            if (\n                estado === \"PERIGO\" ||\n                chamaDetectada\n            ) {\n\n                return \"🔥\";\n\n            }\n\n\n            return \"⚠\";\n\n        },\n\n\n        /* =====================================\n           CLASSE VISUAL DO ALERTA\n           ===================================== */\n\n        classeAlerta(sala) {\n\n            /* Comunicação */\n\n            if (sala.tipoAlerta === \"comunicacao\") {\n\n                if (sala.conexao === \"OFFLINE\") {\n\n                    return \"danger\";\n\n                }\n\n                return \"warning\";\n\n            }\n\n\n            /* Incêndio */\n\n            const chamaDetectada =\n                sala.chama === true ||\n                sala.chama === 1 ||\n                sala.chama === \"1\" ||\n                sala.chama === \"true\";\n\n            const estado = String(\n                sala.estado || \"\"\n            ).trim().toUpperCase();\n\n\n            if (\n                estado === \"PERIGO\" ||\n                chamaDetectada\n            ) {\n\n                return \"danger\";\n\n            }\n\n\n            return \"warning\";\n\n        },\n\n\n        /* =====================================\n           TEXTO DO ESTADO\n           ===================================== */\n\n        textoEstado(sala) {\n\n            /* Comunicação */\n\n            if (sala.tipoAlerta === \"comunicacao\") {\n\n                if (sala.conexao === \"OFFLINE\") {\n\n                    return \"OFFLINE\";\n\n                }\n\n                return \"COMUNICAÇÃO ATRASADA\";\n\n            }\n\n\n            /* Incêndio */\n\n            const chamaDetectada =\n                sala.chama === true ||\n                sala.chama === 1 ||\n                sala.chama === \"1\" ||\n                sala.chama === \"true\";\n\n            const estado = String(\n                sala.estado || \"\"\n            ).trim().toUpperCase();\n\n\n            if (\n                estado === \"PERIGO\" ||\n                chamaDetectada\n            ) {\n\n                return \"PERIGO\";\n\n            }\n\n\n            if (estado === \"ALERTA\") {\n\n                return \"ALERTA\";\n\n            }\n\n\n            return sala.estado || \"REGISTADO\";\n\n        },\n\n\n        /* =====================================\n           FORMATAR HORA\n           ===================================== */\n\n        hora(dataHora) {\n\n            if (!dataHora) {\n\n                return \"--:--:--\";\n\n            }\n\n\n            const data = new Date(dataHora);\n\n\n            if (isNaN(data.getTime())) {\n\n                return \"--:--:--\";\n\n            }\n\n\n            return data.toLocaleTimeString(\n                \"pt-PT\",\n                {\n                    hour: \"2-digit\",\n                    minute: \"2-digit\",\n                    second: \"2-digit\"\n                }\n            );\n\n        }\n\n    }\n\n}\n</script>\n\n\n<style>\n\n/* =========================================\n   PAINEL\n   ========================================= */\n\n.alerts-panel {\n\n    width: 100%;\n\n    box-sizing: border-box;\n\n    padding: 6px;\n\n}\n\n\n/* =========================================\n   CABEÇALHO\n   ========================================= */\n\n.alerts-header {\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    gap: 12px;\n\n    padding-bottom: 15px;\n\n    border-bottom:\n        1px solid #e2e8f0;\n\n}\n\n\n.alerts-title {\n\n    font-size: 20px;\n\n    font-weight: 800;\n\n    color: #0f172a;\n\n}\n\n\n.alerts-subtitle {\n\n    margin-top: 4px;\n\n    font-size: 12px;\n\n    font-weight: 600;\n\n    color: #64748b;\n\n}\n\n\n/* =========================================\n   CONTADOR\n   ========================================= */\n\n.alerts-count {\n\n    min-width: 42px;\n\n    height: 42px;\n\n    padding: 0 12px;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    border-radius: 13px;\n\n    font-size: 18px;\n\n    font-weight: 900;\n\n}\n\n\n.alerts-count.has-alerts {\n\n    color: #ffffff;\n\n    background:\n        linear-gradient(\n            135deg,\n            #dc2626,\n            #ef4444\n        );\n\n}\n\n\n.alerts-count.no-alerts {\n\n    color: #15803d;\n\n    background: #dcfce7;\n\n}\n\n\n/* =========================================\n   NENHUM ALERTA\n   ========================================= */\n\n.no-alerts-box {\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 14px;\n\n    margin-top: 20px;\n\n    padding: 18px;\n\n    border-radius: 16px;\n\n    background: #f0fdf4;\n\n    border: 1px solid #bbf7d0;\n\n}\n\n\n.no-alerts-icon {\n\n    width: 44px;\n\n    height: 44px;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    flex-shrink: 0;\n\n    border-radius: 12px;\n\n    background: #dcfce7;\n\n    color: #16a34a;\n\n    font-size: 23px;\n\n    font-weight: 900;\n\n}\n\n\n.no-alerts-title {\n\n    font-size: 14px;\n\n    font-weight: 800;\n\n    color: #166534;\n\n}\n\n\n.no-alerts-text {\n\n    margin-top: 3px;\n\n    font-size: 12px;\n\n    color: #4b5563;\n\n    line-height: 1.5;\n\n}\n\n\n/* =========================================\n   LISTA\n   ========================================= */\n\n.alerts-list {\n\n    display: flex;\n\n    flex-direction: column;\n\n    gap: 12px;\n\n    margin-top: 18px;\n\n}\n\n\n/* =========================================\n   CARTÃO DO ALERTA\n   ========================================= */\n\n.alert-item {\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: space-between;\n\n    gap: 12px;\n\n    padding: 14px;\n\n    border-radius: 16px;\n\n    background: #ffffff;\n\n    border: 1px solid #e2e8f0;\n\n    box-shadow:\n        0 5px 15px\n        rgba(15, 23, 42, 0.06);\n\n    transition:\n        transform 0.2s ease,\n        box-shadow 0.2s ease;\n\n}\n\n\n.alert-item:hover {\n\n    transform: translateY(-2px);\n\n    box-shadow:\n        0 8px 20px\n        rgba(15, 23, 42, 0.10);\n\n}\n\n\n/* =========================================\n   CONTEÚDO DO CARTÃO\n   ========================================= */\n\n.alert-left {\n\n    display: flex;\n\n    align-items: center;\n\n    gap: 12px;\n\n    min-width: 0;\n\n}\n\n\n.alert-icon {\n\n    width: 42px;\n\n    height: 42px;\n\n    flex-shrink: 0;\n\n    display: flex;\n\n    align-items: center;\n\n    justify-content: center;\n\n    border-radius: 12px;\n\n    font-size: 21px;\n\n}\n\n\n/* =========================================\n   ALERTA / COMUNICAÇÃO ATRASADA\n   ========================================= */\n\n.alert-item.warning {\n\n    border-left:\n        5px solid #f59e0b;\n\n}\n\n\n.alert-item.warning .alert-icon {\n\n    background: #ffedd5;\n\n}\n\n\n.alert-item.warning .alert-state {\n\n    color: #d97706;\n\n}\n\n\n/* =========================================\n   PERIGO / OFFLINE\n   ========================================= */\n\n.alert-item.danger {\n\n    border-left:\n        5px solid #ef4444;\n\n    background:\n        linear-gradient(\n            145deg,\n            #fff1f2,\n            #ffffff\n        );\n\n}\n\n\n.alert-item.danger .alert-icon {\n\n    background: #fee2e2;\n\n}\n\n\n.alert-item.danger .alert-state {\n\n    color: #dc2626;\n\n}\n\n\n/* =========================================\n   INFORMAÇÕES\n   ========================================= */\n\n.alert-room {\n\n    font-size: 15px;\n\n    font-weight: 800;\n\n    color: #0f172a;\n\n}\n\n\n.alert-state {\n\n    margin-top: 3px;\n\n    font-size: 11px;\n\n    font-weight: 800;\n\n    text-transform: uppercase;\n\n    letter-spacing: 0.3px;\n\n}\n\n\n.alert-description {\n\n    margin-top: 4px;\n\n    font-size: 12px;\n\n    color: #64748b;\n\n    line-height: 1.45;\n\n}\n\n\n.alert-time {\n\n    flex-shrink: 0;\n\n    font-size: 11px;\n\n    font-weight: 700;\n\n    color: #64748b;\n\n    white-space: nowrap;\n\n}\n\n\n/* =========================================\n   RESPONSIVIDADE\n   ========================================= */\n\n@media (max-width: 850px) {\n\n    .alert-item {\n\n        align-items: flex-start;\n\n    }\n\n    .alerts-title {\n\n        font-size: 17px;\n\n    }\n\n    .alert-time {\n\n        font-size: 10px;\n\n    }\n\n}\n\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 340,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "70e1cd48873024ed",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Detetar alterações de estado",
+        "func": "// ============================================\n// DETETAR ALTERAÇÕES DE ESTADO DAS SALAS\n// Gerar um evento apenas quando há mudança\n// ============================================\n\nconst salas = Array.isArray(msg.payload)\n    ? msg.payload\n    : [];\n\nconst estadosAnteriores =\n    context.get(\"estadosIncendio\") || {};\n\nconst mensagens = [];\n\nfunction numeroOuNull(valor) {\n    if (\n        valor === null ||\n        valor === undefined ||\n        valor === \"\"\n    ) {\n        return null;\n    }\n\n    const numero = Number(valor);\n\n    return Number.isFinite(numero) ? numero : null;\n}\n\nfunction normalizarChama(valor) {\n    if (\n        valor === true ||\n        valor === 1 ||\n        valor === \"1\" ||\n        valor === \"true\"\n    ) {\n        return true;\n    }\n\n    if (\n        valor === false ||\n        valor === 0 ||\n        valor === \"0\" ||\n        valor === \"false\"\n    ) {\n        return false;\n    }\n\n    return null;\n}\n\nfor (const sala of salas) {\n\n    // Ignorar salas sem identidade ou sem leitura\n    if (\n        sala.sala_id === null ||\n        sala.sala_id === undefined ||\n        !sala.data_hora\n    ) {\n        continue;\n    }\n\n    const salaId = String(sala.sala_id);\n\n    const estadoAtual =\n        String(sala.estado || \"\")\n            .trim()\n            .toUpperCase();\n\n    if (!estadoAtual) {\n        continue;\n    }\n\n    const chamaAtual = normalizarChama(sala.chama);\n\n    const anterior = estadosAnteriores[salaId];\n\n    const primeiraVerificacao = anterior === undefined;\n\n    const estadoMudou =\n        !primeiraVerificacao &&\n        anterior.estado !== estadoAtual;\n\n    const chamaMudou =\n        !primeiraVerificacao &&\n        anterior.chama !== chamaAtual;\n\n    let tipo = null;\n    let descricao = \"\";\n\n    // ========================================\n    // PRIMEIRA VERIFICAÇÃO\n    // Só registar já de início se houver risco\n    // ========================================\n\n    if (primeiraVerificacao) {\n\n        if (\n            estadoAtual === \"PERIGO\" ||\n            chamaAtual === true\n        ) {\n            tipo = \"INCENDIO_DETECTADO\";\n            descricao =\n                \"Sala identificada em situação de PERIGO na primeira verificação.\";\n        } else if (estadoAtual === \"ALERTA\") {\n            tipo = \"ALERTA_DETECTADO\";\n            descricao =\n                \"Sala identificada em estado de ALERTA na primeira verificação.\";\n        } else if (estadoAtual === \"ERRO SENSOR\") {\n            tipo = \"FALHA_SENSOR\";\n            descricao =\n                \"Foi identificado um erro de sensor na primeira verificação.\";\n        }\n    }\n\n    // ========================================\n    // ALTERAÇÕES POSTERIORES\n    // ========================================\n\n    else if (estadoMudou || chamaMudou) {\n\n        if (\n            estadoAtual === \"PERIGO\" ||\n            chamaAtual === true\n        ) {\n            tipo = \"INCENDIO_DETECTADO\";\n            descricao =\n                \"Foi detetada uma condição de PERIGO ou uma chama.\";\n        } else if (estadoAtual === \"ALERTA\") {\n            tipo = \"ALERTA_DETECTADO\";\n            descricao =\n                \"A sala entrou em estado de ALERTA.\";\n        } else if (estadoAtual === \"ERRO SENSOR\") {\n            tipo = \"FALHA_SENSOR\";\n            descricao =\n                \"Foi detetado um erro no sensor.\";\n        } else if (\n            anterior.estado === \"PERIGO\" ||\n            anterior.estado === \"ALERTA\" ||\n            anterior.estado === \"ERRO SENSOR\" ||\n            anterior.chama === true\n        ) {\n            tipo = \"SITUACAO_NORMALIZADA\";\n            descricao =\n                \"A condição anterior deixou de estar ativa. Estado atual: \" +\n                estadoAtual + \".\";\n        } else {\n            tipo = \"ALTERACAO_ESTADO\";\n            descricao =\n                \"O estado mudou de \" +\n                anterior.estado +\n                \" para \" +\n                estadoAtual +\n                \".\";\n        }\n    }\n\n    // ========================================\n    // PREPARAR INSERT QUANDO HÁ EVENTO\n    // ========================================\n\n    if (tipo !== null) {\n\n        const evento = {\n            payload: {\n                tipo: tipo,\n                sala: sala.nome\n            },\n\n            params: [\n                Number(sala.sala_id),\n                tipo,\n                descricao,\n                estadoAtual,\n                numeroOuNull(sala.temperatura),\n                numeroOuNull(sala.humidade),\n                numeroOuNull(sala.gas),\n                chamaAtual\n            ]\n        };\n\n        mensagens.push(evento);\n    }\n\n    // Guardar estado para a próxima consulta\n    estadosAnteriores[salaId] = {\n        estado: estadoAtual,\n        chama: chamaAtual\n    };\n}\n\n// Guardar os estados anteriores\ncontext.set(\"estadosIncendio\", estadosAnteriores);\n\n// Enviar zero ou várias mensagens pela única saída\nreturn mensagens.length > 0\n    ? [mensagens]\n    : null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 160,
+        "y": 1060,
+        "wires": [
+            [
+                "6b2b2ead5bddfaa4",
+                "dd7e6b7a60ffeaff"
+            ]
+        ]
+    },
+    {
+        "id": "6b2b2ead5bddfaa4",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Gravar evento",
+        "query": "INSERT INTO eventos_incendio\n    (\n        sala_id,\n        tipo,\n        descricao,\n        estado,\n        temperatura,\n        humidade,\n        gas,\n        chama\n    )\nVALUES\n    ($1, $2, $3, $4, $5, $6, $7, $8);",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 420,
+        "y": 1060,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dd7e6b7a60ffeaff",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 10",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 400,
+        "y": 1120,
+        "wires": []
+    },
+    {
+        "id": "3a402e5b2e09cf78",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Atualizar incidentes do painel",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "3",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "10",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 1120,
+        "wires": [
+            [
+                "0c4c81de4ce885dd"
+            ]
+        ]
+    },
+    {
+        "id": "0c4c81de4ce885dd",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Buscar incidentes do painel",
+        "query": "SELECT\n    e.id,\n    e.data_hora,\n    s.nome AS sala,\n    e.tipo,\n    e.descricao,\n    e.estado,\n    e.temperatura,\n    e.humidade,\n    e.gas,\n    e.chama\nFROM eventos_incendio e\nLEFT JOIN salas s\n    ON s.id = e.sala_id\nORDER BY e.data_hora DESC\nLIMIT 10;",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 440,
+        "y": 1180,
+        "wires": [
+            [
+                "f5eae9132fb9ab32",
+                "6d38c9706135be5b"
+            ]
+        ]
+    },
+    {
+        "id": "f5eae9132fb9ab32",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 11",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 1180,
+        "wires": []
+    },
+    {
+        "id": "6d38c9706135be5b",
+        "type": "ui-template",
+        "z": "f335b0663cd58aa3",
+        "group": "aa834194faf31a05",
+        "page": "",
+        "ui": "",
+        "name": "",
+        "order": 1,
+        "width": "6",
+        "height": "5",
+        "head": "",
+        "format": "<template>\n    <div class=\"incidents-panel\">\n\n        <div class=\"incidents-header\">\n            <div>\n                <div class=\"incidents-title\">\n                    Histórico de Incidentes\n                </div>\n                <div class=\"incidents-subtitle\">\n                    Registos recentes do sistema\n                </div>\n            </div>\n\n            <div class=\"incidents-count\">\n                {{ eventos.length }}\n            </div>\n        </div>\n\n        <div v-if=\"eventos.length === 0\" class=\"empty-state\">\n            <div class=\"empty-icon\">✓</div>\n            <div>\n                <strong>Sem incidentes registados</strong>\n                <p>Os novos acontecimentos aparecerão aqui.</p>\n            </div>\n        </div>\n\n        <div v-else class=\"incidents-table-wrap\">\n            <table class=\"incidents-table\">\n                <thead>\n                    <tr>\n                        <th>Data / Hora</th>\n                        <th>Incidente</th>\n                        <th>Sala</th>\n                        <th>Estado</th>\n                    </tr>\n                </thead>\n\n                <tbody>\n                    <tr\n                        v-for=\"evento in eventos\"\n                        :key=\"evento.id\"\n                    >\n                        <td class=\"date-cell\">\n                            <strong>{{ formatarData(evento.data_hora) }}</strong>\n                            <span>{{ formatarHora(evento.data_hora) }}</span>\n                        </td>\n\n                        <td>\n                            <div class=\"event-type\">\n                                <span class=\"event-icon\">\n                                    {{ iconeEvento(evento.tipo) }}\n                                </span>\n                                <span>\n                                    {{ formatarTipo(evento.tipo) }}\n                                </span>\n                            </div>\n                            <div class=\"event-description\">\n                                {{ evento.descricao }}\n                            </div>\n                        </td>\n\n                        <td class=\"room-cell\">\n                            {{ evento.sala || \"Sala desconhecida\" }}\n                        </td>\n\n                        <td>\n                            <span\n                                class=\"state-badge\"\n                                :class=\"classeEstado(evento)\"\n                            >\n                                {{ textoEstado(evento) }}\n                            </span>\n                        </td>\n                    </tr>\n                </tbody>\n            </table>\n        </div>\n\n    </div>\n</template>\n\n<script>\nexport default {\n    data() {\n        return {\n            eventos: []\n        }\n    },\n\n    watch: {\n        msg: {\n            deep: true,\n            handler(msg) {\n                if (msg && Array.isArray(msg.payload)) {\n                    this.eventos = msg.payload\n                }\n            }\n        }\n    },\n\n    methods: {\n        formatarData(valor) {\n            if (!valor) return \"--\"\n\n            const data = new Date(valor)\n\n            if (isNaN(data.getTime())) return \"--\"\n\n            return data.toLocaleDateString(\"pt-PT\")\n        },\n\n        formatarHora(valor) {\n            if (!valor) return \"--:--:--\"\n\n            const data = new Date(valor)\n\n            if (isNaN(data.getTime())) return \"--:--:--\"\n\n            return data.toLocaleTimeString(\"pt-PT\", {\n                hour: \"2-digit\",\n                minute: \"2-digit\",\n                second: \"2-digit\"\n            })\n        },\n\n        formatarTipo(tipo) {\n            const nomes = {\n                INCENDIO_DETECTADO: \"Incêndio detetado\",\n                ALERTA_DETECTADO: \"Alerta detetado\",\n                FALHA_SENSOR: \"Falha de sensor\",\n                SITUACAO_NORMALIZADA: \"Situação normalizada\",\n                ALTERACAO_ESTADO: \"Alteração de estado\"\n            }\n\n            return nomes[tipo] || tipo || \"Evento\"\n        },\n\n        iconeEvento(tipo) {\n            if (tipo === \"INCENDIO_DETECTADO\") return \"🔥\"\n            if (tipo === \"ALERTA_DETECTADO\") return \"⚠\"\n            if (tipo === \"FALHA_SENSOR\") return \"⚙\"\n            if (tipo === \"SITUACAO_NORMALIZADA\") return \"✓\"\n\n            return \"●\"\n        },\n\n        classeEstado(evento) {\n            if (evento.tipo === \"INCENDIO_DETECTADO\" ||\n                evento.estado === \"PERIGO\") {\n                return \"danger\"\n            }\n\n            if (evento.tipo === \"FALHA_SENSOR\") {\n                return \"offline\"\n            }\n\n            if (evento.estado === \"ALERTA\" ||\n                evento.tipo === \"ALERTA_DETECTADO\") {\n                return \"warning\"\n            }\n\n            return \"normal\"\n        },\n\n        textoEstado(evento) {\n            if (evento.tipo === \"INCENDIO_DETECTADO\" ||\n                evento.estado === \"PERIGO\") {\n                return \"PERIGO\"\n            }\n\n            if (evento.tipo === \"FALHA_SENSOR\") {\n                return \"FALHA\"\n            }\n\n            if (evento.estado === \"ALERTA\" ||\n                evento.tipo === \"ALERTA_DETECTADO\") {\n                return \"ALERTA\"\n            }\n\n            return evento.estado || \"REGISTADO\"\n        }\n    }\n}\n</script>\n\n<style>\n.incidents-panel {\n    width: 100%;\n    padding: 6px;\n    box-sizing: border-box;\n    color: #0f172a;\n}\n\n.incidents-header {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 12px;\n    padding-bottom: 16px;\n    border-bottom: 1px solid #e2e8f0;\n    margin-bottom: 14px;\n}\n\n.incidents-title {\n    font-size: 20px;\n    font-weight: 800;\n}\n\n.incidents-subtitle {\n    margin-top: 4px;\n    font-size: 12px;\n    color: #64748b;\n}\n\n.incidents-count {\n    min-width: 38px;\n    height: 38px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    border-radius: 12px;\n    background: #dbeafe;\n    color: #1d4ed8;\n    font-weight: 800;\n}\n\n.incidents-table-wrap {\n    max-height: 360px;\n    overflow: auto;\n    border: 1px solid #e2e8f0;\n    border-radius: 14px;\n}\n\n.incidents-table {\n    width: 100%;\n    border-collapse: separate;\n    border-spacing: 0;\n    font-size: 12px;\n    text-align: left;\n}\n\n.incidents-table thead th {\n    position: sticky;\n    top: 0;\n    z-index: 2;\n    padding: 12px 10px;\n    background: #0f172a;\n    color: #ffffff;\n    font-weight: 700;\n    white-space: nowrap;\n}\n\n.incidents-table tbody td {\n    padding: 12px 10px;\n    border-bottom: 1px solid #e2e8f0;\n    vertical-align: top;\n}\n\n.incidents-table tbody tr:nth-child(even) {\n    background: #f8fafc;\n}\n\n.incidents-table tbody tr:hover {\n    background: #eff6ff;\n}\n\n.date-cell strong,\n.date-cell span {\n    display: block;\n    white-space: nowrap;\n}\n\n.date-cell strong {\n    font-size: 11px;\n}\n\n.date-cell span {\n    margin-top: 4px;\n    color: #64748b;\n}\n\n.event-type {\n    display: flex;\n    align-items: center;\n    gap: 6px;\n    font-weight: 700;\n    min-width: 130px;\n}\n\n.event-icon {\n    font-size: 15px;\n}\n\n.event-description {\n    margin-top: 5px;\n    color: #64748b;\n    line-height: 1.4;\n    min-width: 130px;\n}\n\n.room-cell {\n    white-space: nowrap;\n    font-weight: 600;\n}\n\n.state-badge {\n    display: inline-block;\n    padding: 5px 8px;\n    border-radius: 7px;\n    font-size: 10px;\n    font-weight: 800;\n}\n\n.state-badge.normal {\n    background: #dcfce7;\n    color: #166534;\n}\n\n.state-badge.warning {\n    background: #ffedd5;\n    color: #9a3412;\n}\n\n.state-badge.danger {\n    background: #fee2e2;\n    color: #b91c1c;\n}\n\n.state-badge.offline {\n    background: #e2e8f0;\n    color: #334155;\n}\n\n.empty-state {\n    display: flex;\n    align-items: center;\n    gap: 14px;\n    padding: 24px 12px;\n}\n\n.empty-icon {\n    width: 42px;\n    height: 42px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    border-radius: 12px;\n    color: #15803d;\n    background: #dcfce7;\n    font-size: 22px;\n    font-weight: 800;\n}\n\n.empty-state p {\n    margin: 5px 0 0;\n    color: #64748b;\n    font-size: 12px;\n}\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 680,
+        "y": 1220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4b788e28b1aaea1e",
+        "type": "postgresql",
+        "z": "f335b0663cd58aa3",
+        "name": "Buscar dados gráfico principal",
+        "query": "SELECT\n    data_hora,\n    temperatura,\n    gas\nFROM (\n    SELECT\n        data_hora,\n        temperatura,\n        gas\n    FROM leituras\n    WHERE sala_id = 1\n    ORDER BY data_hora DESC\n    LIMIT 100\n) AS ultimas_leituras\nORDER BY data_hora ASC;",
+        "postgreSQLConfig": "1ed81ce4d9613dbc",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 430,
+        "y": 1240,
+        "wires": [
+            [
+                "351c0dd1f692a5bc",
+                "517d8ca1c37ddcd6"
+            ]
+        ]
+    },
+    {
+        "id": "0854f5b7112c7505",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Atualizar gráfico principal",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "3",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "30",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 160,
+        "y": 1180,
+        "wires": [
+            [
+                "4b788e28b1aaea1e"
+            ]
+        ]
+    },
+    {
+        "id": "351c0dd1f692a5bc",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 12",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "517d8ca1c37ddcd6",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Preparar gráfico Temperatura e MQ-2",
+        "func": "// ============================================\n// PREPARAR GRÁFICO DE TEMPERATURA E MQ-2\n// ============================================\n\nconst leituras = Array.isArray(msg.payload)\n    ? [...msg.payload]\n    : [];\n\n// Ordenar as leituras da mais antiga para a mais recente\nleituras.sort((a, b) =>\n    new Date(a.data_hora).getTime() -\n    new Date(b.data_hora).getTime()\n);\n\nconst mensagens = [];\n\nfor (const leitura of leituras) {\n\n    const timestamp =\n        new Date(leitura.data_hora).getTime();\n\n    if (!Number.isFinite(timestamp)) {\n        continue;\n    }\n\n    // Ponto da temperatura\n    const temperatura = Number(leitura.temperatura);\n\n    if (\n        leitura.temperatura !== null &&\n        leitura.temperatura !== undefined &&\n        Number.isFinite(temperatura)\n    ) {\n        mensagens.push({\n            topic: \"Temperatura\",\n            payload: {\n                x: timestamp,\n                y: temperatura\n            }\n        });\n    }\n\n    // Ponto do MQ-2\n    const gas = Number(leitura.gas);\n\n    if (\n        leitura.gas !== null &&\n        leitura.gas !== undefined &&\n        Number.isFinite(gas)\n    ) {\n        mensagens.push({\n            topic: \"MQ-2\",\n            payload: {\n                x: timestamp,\n                y: gas\n            }\n        });\n    }\n}\n\n// Sem leituras: limpar o gráfico\nif (mensagens.length === 0) {\n    return [[{\n        topic: \"Temperatura\",\n        payload: [],\n        action: \"replace\"\n    }]];\n}\n\n// A primeira mensagem substitui os dados antigos.\n// As restantes acrescentam os pontos seguintes.\nmensagens.forEach((mensagem, indice) => {\n    mensagem.action = indice === 0\n        ? \"replace\"\n        : \"append\";\n});\n\nreturn [mensagens];",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 1320,
+        "wires": [
+            [
+                "2284c2b8414d1cdc"
+            ]
+        ]
+    },
+    {
+        "id": "2284c2b8414d1cdc",
+        "type": "ui-chart",
+        "z": "f335b0663cd58aa3",
+        "group": "ab2ac72e82069494",
+        "name": "Gráfico de Temperatura e MQ-2",
+        "label": "",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Hora",
+        "xAxisProperty": "x",
+        "xAxisPropertyType": "property",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Temperatura / MQ-2",
+        "yAxisProperty": "y",
+        "yAxisPropertyType": "property",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": "5",
+        "className": "",
+        "interpolation": "linear",
+        "x": 610,
+        "y": 1380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9d262db5cfbdb764",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "Aplicar estilo ao gráfico principal",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "3",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "10",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 180,
+        "y": 1300,
+        "wires": [
+            [
+                "1b83fdd9102fa3f7"
+            ]
+        ]
+    },
+    {
+        "id": "1b83fdd9102fa3f7",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Configurar gráfico principal",
+        "func": "// Atualizar apenas o estilo do gráfico.\n// Não enviar dados novos neste Function.\n\ndelete msg.payload;\ndelete msg.topic;\ndelete msg.action;\n\nmsg.ui_update = {\n    chartOptions: {\n        tooltip: {\n            trigger: \"axis\"\n        },\n\n        legend: {\n            top: 8\n        },\n\n        grid: {\n            left: 58,\n            right: 65,\n            top: 45,\n            bottom: 38,\n            containLabel: true\n        },\n\n        yAxis: [\n            {\n                type: \"value\",\n                name: \"Temperatura (°C)\",\n                position: \"left\",\n                scale: true,\n                nameLocation: \"middle\",\n                nameGap: 42\n            },\n            {\n                type: \"value\",\n                name: \"MQ-2 (ADC)\",\n                position: \"right\",\n                scale: true,\n                nameLocation: \"middle\",\n                nameGap: 48\n            }\n        ],\n\n        series: [\n            {\n                name: \"Temperatura\",\n                type: \"line\",\n                yAxisIndex: 0,\n                smooth: true,\n                symbol: \"none\",\n                lineStyle: {\n                    color: \"#f97316\",\n                    width: 3\n                },\n                itemStyle: {\n                    color: \"#f97316\"\n                }\n            },\n            {\n                name: \"MQ-2\",\n                type: \"line\",\n                yAxisIndex: 1,\n                smooth: true,\n                symbol: \"none\",\n                lineStyle: {\n                    color: \"#2563eb\",\n                    width: 3\n                },\n                itemStyle: {\n                    color: \"#2563eb\"\n                }\n            }\n        ]\n    }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 260,
+        "y": 1380,
+        "wires": [
+            [
+                "2284c2b8414d1cdc"
+            ]
+        ]
+    },
+    {
+        "id": "25971ef45abece3d",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "TESTE SIMULADO - SALA 02",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "5",
+        "topic": "imetro/incendio/sala/2/dados",
+        "payload": " {   \"temperatura\": 25.5,   \"humidade\": 55,   \"gas\": 150,   \"chama\": false,   \"estado\": \"NORMAL\",   \"sala_id\": 2 }",
+        "payloadType": "json",
+        "x": 170,
+        "y": 220,
+        "wires": [
+            [
+                "d79d0021a065a1ce"
+            ]
+        ]
+    },
+    {
+        "id": "8956751e26f4537c",
+        "type": "inject",
+        "z": "f335b0663cd58aa3",
+        "name": "TESTE SIMULADO - SALA 03",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "5",
+        "topic": "imetro/incendio/sala/3/dados",
+        "payload": " {   \"temperatura\": 26,   \"humidade\": 52,   \"gas\": 120,   \"chama\": false,   \"estado\": \"NORMAL\",   \"sala_id\": 3 }",
+        "payloadType": "json",
+        "x": 190,
+        "y": 260,
+        "wires": [
+            [
+                "d79d0021a065a1ce"
+            ]
+        ]
+    },
+    {
+        "id": "ed3a9e8c28a8a8ea",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Preparar comando MQTT da bomba",
+        "func": "\n/* IMETRO — Preparar comando MQTT da bomba */\n\nconst dados = msg.payload;\n\nif (!dados || typeof dados.bomba !== \"boolean\") {\n    node.warn(\"Comando inválido: esperado bomba true/false.\");\n    return null;\n}\n\n// Tópico subscrito pelo ESP32\nmsg.topic = \"imetro/incendio/comando/bomba\";\n\n// O ESP32 espera o texto \"1\" ou \"0\"\nmsg.payload = dados.bomba ? \"1\" : \"0\";\n\nmsg.bombaEstado = dados.bomba ? \"ATIVADA\" : \"DESATIVADA\";\nmsg.modo = \"AUTOMATICO\";\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 1020,
+        "wires": [
+            [
+                "8bfd05fea914f4ba",
+                "ab9345aa6d812ef9"
+            ]
+        ]
+    },
+    {
+        "id": "8bfd05fea914f4ba",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "Debug comando MQTT da bomba",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 1100,
+        "wires": []
+    },
+    {
+        "id": "ab9345aa6d812ef9",
+        "type": "mqtt out",
+        "z": "f335b0663cd58aa3",
+        "name": "",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "ba34adf25e52301a",
+        "x": 650,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "f9eba1bcf375c202",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Medir latência ESP32 - Node-RED",
+        "func": "\nconst p = msg.payload;\n\nif (!p || typeof p !== \"object\" || Array.isArray(p)) {\n    node.warn(\"Medição: o payload recebido não é um objeto JSON.\");\n    return null;\n}\n\nconst rececaoNodeRedMs = Date.now();\n\nfunction timestampValido(valor) {\n    if (valor === null || valor === undefined || valor === \"\") {\n        return null;\n    }\n\n    const n = Number(valor);\n    return Number.isFinite(n) && n > 0 ? n : null;\n}\n\nconst deteccaoMs = timestampValido(p.timestamp_deteccao_ms);\nconst publicacaoMs = timestampValido(p.timestamp_publicacao_ms);\n\nconst relogioValido =\n    p.relogio_sincronizado === true ||\n    String(p.relogio_sincronizado).toLowerCase() === \"true\";\n\nconst latenciaDeteccaoMs =\n    relogioValido && deteccaoMs !== null\n        ? rececaoNodeRedMs - deteccaoMs\n        : null;\n\nconst latenciaPublicacaoMs =\n    relogioValido && publicacaoMs !== null\n        ? rececaoNodeRedMs - publicacaoMs\n        : null;\n\nlet validacao = \"OK\";\n\nif (!relogioValido || deteccaoMs === null || publicacaoMs === null) {\n    validacao = \"INVALIDO: timestamp em falta ou relógio não sincronizado\";\n} else if (latenciaDeteccaoMs < 0 || latenciaPublicacaoMs < 0) {\n    validacao = \"INVALIDO: relógios dessincronizados ou timestamp futuro\";\n}\n\nmsg.payload = {\n    topico: msg.topic || \"\",\n    estado: p.estado ?? null,\n\n    temperatura: p.temperatura ?? null,\n    humidade: p.humidade ?? p.umidade ?? null,\n    gas: p.gas ?? null,\n    chama: p.chama ?? null,\n\n    timestampDeteccaoESP32Ms: deteccaoMs,\n    timestampPublicacaoESP32Ms: publicacaoMs,\n    timestampRececaoNodeRedMs: rececaoNodeRedMs,\n    horaRececaoNodeRedUTC: new Date(rececaoNodeRedMs).toISOString(),\n\n    latenciaDeteccaoAteNodeRedMs:\n        validacao === \"OK\" ? latenciaDeteccaoMs : null,\n\n    latenciaPublicacaoAteNodeRedMs:\n        validacao === \"OK\" ? latenciaPublicacaoMs : null,\n\n    validacao: validacao\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 180,
+        "y": 1460,
+        "wires": [
+            [
+                "329496d0ea2704ae"
+            ]
+        ]
+    },
+    {
+        "id": "329496d0ea2704ae",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "debug 13",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 1460,
+        "wires": []
+    },
+    {
+        "id": "f1f9f5a4265092a5",
+        "type": "function",
+        "z": "f335b0663cd58aa3",
+        "name": "Registar sucesso Telegram",
+        "func": "\n/* IMETRO — REGISTAR SUCESSO DO ENVIO TELEGRAM */\n\nconst agora = Date.now();\nconst medicao = msg._medicaoTelegram || {};\n\nconst timestampDeteccao = Number(\n    medicao.timestampDeteccaoESP32Ms\n);\n\nconst timestampPreparacao = Number(\n    medicao.timestampPreparacaoTelegramMs\n);\n\nconst resultado = {\n    sala_id: medicao.sala_id ?? null,\n    sala: medicao.sala ?? null,\n    tipoEvento: medicao.tipoEvento ?? null,\n    estado: medicao.estado ?? null,\n\n    timestampDeteccaoESP32Ms:\n        Number.isFinite(timestampDeteccao) && timestampDeteccao > 0\n            ? timestampDeteccao\n            : null,\n\n    timestampPreparacaoTelegramMs:\n        Number.isFinite(timestampPreparacao) && timestampPreparacao > 0\n            ? timestampPreparacao\n            : null,\n\n    timestampAceiteTelegramMs: agora,\n\n    latenciaPreparacaoAteAceiteTelegramMs:\n        Number.isFinite(timestampPreparacao) &&\n            timestampPreparacao > 0\n            ? agora - timestampPreparacao\n            : null,\n\n    latenciaDeteccaoAteAceiteTelegramMs:\n        Number.isFinite(timestampDeteccao) &&\n            timestampDeteccao > 0\n            ? agora - timestampDeteccao\n            : null,\n\n    observacao:\n        \"O timestamp representa o retorno de sucesso do nó Telegram; \" +\n        \"nao representa a hora exata em que a mensagem apareceu no telemovel.\"\n};\n\nnode.warn(\n    \"IMETRO_METRICA_TELEGRAM_SUCESSO \" +\n    JSON.stringify(resultado)\n);\n\nmsg.payload = resultado;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 860,
+        "y": 660,
+        "wires": [
+            [
+                "4f5582ffd169a299"
+            ]
+        ]
+    },
+    {
+        "id": "b955917712cfdf52",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "Erros Telegram",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "4f5582ffd169a299",
+        "type": "debug",
+        "z": "f335b0663cd58aa3",
+        "name": "Métricas Telegram -Sucesso",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 920,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "5c7e88e013d12923",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-postgresql": "0.16.2",
+            "@flowfuse/node-red-dashboard": "1.31.0",
+            "node-red-contrib-telegrambot": "19.0.3"
+        }
+    }
+]
