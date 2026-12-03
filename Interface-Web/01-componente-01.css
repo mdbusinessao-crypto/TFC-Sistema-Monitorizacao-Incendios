@@ -1,0 +1,193 @@
+.dashboard-header {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 22px 28px;
+
+    border-radius: 24px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0b1220 0%,
+            #172554 55%,
+            #1d4ed8 100%
+        );
+
+    box-shadow:
+        0 12px 34px
+        rgba(15,23,42,0.20);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* brilho decorativo */
+
+.dashboard-header::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 240px;
+    height: 240px;
+
+    right: -80px;
+    top: -120px;
+
+    background:
+        rgba(96,165,250,0.18);
+
+    border-radius: 50%;
+
+}
+
+
+/* conteúdo */
+
+.header-content {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+
+    gap: 30px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* texto */
+
+.header-text {
+
+    min-width: 0;
+
+    flex: 1;
+}
+
+
+.dashboard-title {
+
+    font-size: 30px;
+
+    font-weight: 850;
+
+    letter-spacing: 0.4px;
+
+    line-height: 1.15;
+}
+
+
+.dashboard-subtitle {
+
+    margin-top: 8px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    opacity: 0.82;
+}
+
+
+/* relógio */
+
+.clock-box {
+
+    min-width: 175px;
+
+    padding-left: 22px;
+
+    border-left:
+        1px solid
+        rgba(255,255,255,0.22);
+
+    text-align: right;
+}
+
+
+.clock-label {
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+
+    opacity: 0.65;
+
+    margin-bottom: 3px;
+}
+
+
+.clock-time {
+
+    font-size: 28px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    line-height: 1.1;
+}
+
+
+.clock-date {
+
+    margin-top: 5px;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    opacity: 0.72;
+
+    text-transform: capitalize;
+}
+
+
+/* responsivo */
+
+@media (max-width: 700px) {
+
+    .header-content {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .clock-box {
+
+        width: 100%;
+
+        min-width: 0;
+
+        padding-left: 0;
+
+        padding-top: 12px;
+
+        border-left: none;
+
+        border-top:
+            1px solid
+            rgba(255,255,255,0.22);
+
+        text-align: left;
+    }
+
+}

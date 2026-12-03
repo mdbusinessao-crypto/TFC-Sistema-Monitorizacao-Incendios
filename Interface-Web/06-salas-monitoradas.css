@@ -1,0 +1,310 @@
+/* =========================================
+   GRELHA DAS SALAS
+   ========================================= */
+
+.rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   CARTÃO DA SALA
+   ========================================= */
+
+.room-card {
+    min-height: 220px;
+    border-radius: 22px;
+    padding: 22px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #f8fafc
+    );
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 28px rgba(15, 23, 42, 0.09);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* Efeito ao passar o rato */
+
+.room-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 16px 34px rgba(15, 23, 42, 0.14);
+}
+
+
+/* =========================================
+   CABEÇALHO
+   ========================================= */
+
+.room-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+
+    padding-bottom: 16px;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+/* Nome da sala */
+
+.room-name {
+    font-size: 22px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+
+/* Estado do incêndio */
+
+.room-status {
+    margin-top: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+
+/* Última atualização */
+
+.room-update {
+    margin-top: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #94a3b8;
+    letter-spacing: 0.2px;
+}
+
+
+/* =========================================
+   ESTADO DA COMUNICAÇÃO
+   ========================================= */
+
+.connection-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    margin-top: 6px;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+
+/* Ponto indicador */
+
+.connection-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+    flex-shrink: 0;
+}
+
+
+/* ONLINE — verde */
+
+.connection-online {
+    color: #15803d;
+}
+
+
+/* COMUNICAÇÃO ATRASADA — amarelo/laranja */
+
+.connection-delayed {
+    color: #d97706;
+}
+
+
+/* OFFLINE — vermelho */
+
+.connection-offline {
+    color: #dc2626;
+}
+
+
+/* SEM DADOS — cinzento */
+
+.connection-nodata {
+    color: #64748b;
+}
+
+
+/* =========================================
+   INDICADOR DO ESTADO DO INCÊNDIO
+   ========================================= */
+
+.room-indicator {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+
+/* =========================================
+   DADOS DOS SENSORES
+   ========================================= */
+
+.room-data {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+
+.data-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+.data-item span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+
+.data-item strong {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+
+/* =========================================
+   ESTADO NORMAL
+   ========================================= */
+
+.room-card.normal {
+    border-left: 5px solid #22c55e;
+}
+
+.room-card.normal .room-status,
+.room-card.normal .room-indicator {
+    color: #16a34a;
+}
+
+.room-card.normal .room-indicator {
+    background: #dcfce7;
+}
+
+
+/* =========================================
+   ATENÇÃO
+   ========================================= */
+
+.room-card.attention {
+    border-left: 5px solid #eab308;
+}
+
+.room-card.attention .room-status,
+.room-card.attention .room-indicator {
+    color: #ca8a04;
+}
+
+.room-card.attention .room-indicator {
+    background: #fef9c3;
+}
+
+
+/* =========================================
+   ALERTA
+   ========================================= */
+
+.room-card.warning {
+    border-left: 5px solid #f59e0b;
+}
+
+.room-card.warning .room-status,
+.room-card.warning .room-indicator {
+    color: #d97706;
+}
+
+.room-card.warning .room-indicator {
+    background: #ffedd5;
+}
+
+
+/* =========================================
+   PERIGO
+   ========================================= */
+
+.room-card.danger {
+    border-left: 5px solid #ef4444;
+
+    background: linear-gradient(
+        145deg,
+        #fff1f2,
+        #ffffff
+    );
+}
+
+.room-card.danger .room-status,
+.room-card.danger .room-indicator {
+    color: #dc2626;
+}
+
+.room-card.danger .room-indicator {
+    background: #fee2e2;
+}
+
+
+/* =========================================
+   SEM DADOS
+   ========================================= */
+
+.room-card.nodata {
+    border-left: 5px solid #94a3b8;
+    opacity: 0.82;
+}
+
+.room-card.nodata .room-status,
+.room-card.nodata .room-indicator {
+    color: #64748b;
+}
+
+.room-card.nodata .room-indicator {
+    background: #f1f5f9;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+   ========================================= */
+
+@media (max-width: 900px) {
+    .rooms-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,135 @@
+/* =====================================================
+   ESTILO GERAL — VISÃO GERAL
+   ===================================================== */
+
+body {
+    background: #eef2f7 !important;
+}
+
+/* Fundo principal do Dashboard */
+.v-main {
+    background: #eef2f7 !important;
+}
+
+/* =====================================================
+   GRUPOS
+   ===================================================== */
+
+.nrdb-ui-group {
+    background: transparent !important;
+    padding: 12px !important;
+}
+
+/* Cartão do grupo */
+.nrdb-ui-group .v-card {
+    background: #ffffff !important;
+    border-radius: 22px !important;
+    border: none !important;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.10) !important;
+    overflow: hidden !important;
+}
+
+/* =====================================================
+   TÍTULOS DOS GRUPOS
+   ===================================================== */
+
+.nrdb-ui-group .v-card-title {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    padding: 18px 22px !important;
+    color: #0f172a !important;
+}
+
+/* =====================================================
+   GAUGES
+   ===================================================== */
+
+.nrdb-ui-gauge {
+    background: #ffffff !important;
+    border-radius: 20px !important;
+    padding: 10px !important;
+}
+
+/* Valor do gauge */
+.nrdb-ui-gauge-value {
+    font-weight: 800 !important;
+}
+
+/* =====================================================
+   TEXTO DOS INDICADORES
+   ===================================================== */
+
+.nrdb-ui-text {
+    background: #ffffff !important;
+    border-radius: 20px !important;
+    padding: 18px !important;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Label */
+.nrdb-ui-text-label {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #64748b !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.8px !important;
+}
+
+/* Valor */
+.nrdb-ui-text-value {
+    font-size: 30px !important;
+    font-weight: 800 !important;
+}
+
+/* =====================================================
+   CABEÇALHO / TÍTULO DO SISTEMA
+   ===================================================== */
+
+.dashboard-header {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a
+    ) !important;
+
+    color: white !important;
+    border-radius: 22px !important;
+    padding: 24px !important;
+    margin-bottom: 18px !important;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.18) !important;
+}
+
+/* =====================================================
+   ESTADOS
+   ===================================================== */
+
+.nrdb-ui-text:has(.nrdb-ui-text-value) {
+    transition: all 0.25s ease !important;
+}
+
+/* =====================================================
+   NAVEGAÇÃO LATERAL
+   ===================================================== */
+
+.v-navigation-drawer {
+    background: #0f172a !important;
+}
+
+.v-navigation-drawer .v-list-item-title {
+    color: #e2e8f0 !important;
+    font-weight: 600 !important;
+}
+
+.v-navigation-drawer .v-list-item--active {
+    background: #1e3a8a !important;
+    border-radius: 12px !important;
+    margin: 4px 8px !important;
+}
+
+/* =====================================================
+   ESPAÇAMENTO GERAL
+   ===================================================== */
+
+.v-container {
+    padding: 20px !important;
+}

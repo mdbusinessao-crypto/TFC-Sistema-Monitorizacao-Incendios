@@ -1,0 +1,182 @@
+/* =====================================================
+   FUNDO GLOBAL
+   ===================================================== */
+
+html,
+body {
+    background:
+        radial-gradient(
+            circle at 10% 0%,
+            rgba(37, 99, 235, 0.10),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 90% 100%,
+            rgba(30, 58, 138, 0.08),
+            transparent 30%
+        ),
+        #eef2f7 !important;
+}
+
+.v-main {
+    background:
+        radial-gradient(
+            circle at 12% 8%,
+            rgba(59, 130, 246, 0.08),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 88% 88%,
+            rgba(15, 23, 42, 0.06),
+            transparent 30%
+        ),
+        #eef2f7 !important;
+}
+
+
+/* =====================================================
+   CONTEÚDO
+   ===================================================== */
+
+.v-main .v-container {
+    padding: 18px !important;
+}
+
+
+/* =====================================================
+   GRUPOS
+   ===================================================== */
+
+.nrdb-ui-group {
+    background: transparent !important;
+    padding: 10px !important;
+}
+
+.nrdb-ui-group .v-card {
+    background: rgba(255,255,255,0.96) !important;
+    border: 1px solid rgba(255,255,255,0.85) !important;
+    border-radius: 24px !important;
+
+    box-shadow:
+        0 10px 30px rgba(15,23,42,0.08),
+        0 2px 8px rgba(15,23,42,0.04) !important;
+}
+
+
+/* =====================================================
+   TÍTULOS DOS GRUPOS
+   ===================================================== */
+
+.nrdb-ui-group .v-card-title {
+    color: #0f172a !important;
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.2px !important;
+}
+
+
+/* =====================================================
+   BARRA LATERAL
+   ===================================================== */
+
+.v-navigation-drawer {
+    background:
+        linear-gradient(
+            180deg,
+            #0b1220 0%,
+            #101a31 100%
+        ) !important;
+
+    color: #ffffff !important;
+
+    box-shadow:
+        6px 0 24px rgba(15,23,42,0.14) !important;
+}
+
+.v-navigation-drawer .v-list-item {
+    margin: 5px 9px !important;
+    border-radius: 13px !important;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease !important;
+}
+
+.v-navigation-drawer .v-list-item-title {
+    color: #dbeafe !important;
+    font-weight: 600 !important;
+}
+
+.v-navigation-drawer .v-icon {
+    color: #93c5fd !important;
+}
+
+.v-navigation-drawer .v-list-item--active {
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #1d4ed8
+        ) !important;
+
+    box-shadow:
+        0 6px 16px rgba(37,99,235,0.28) !important;
+}
+
+.v-navigation-drawer .v-list-item--active .v-list-item-title,
+.v-navigation-drawer .v-list-item--active .v-icon {
+    color: #ffffff !important;
+}
+
+
+/* =====================================================
+   BARRA SUPERIOR
+   ===================================================== */
+
+.v-app-bar {
+    background:
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #1e3a8a
+        ) !important;
+
+    color: #ffffff !important;
+
+    border-bottom: none !important;
+
+    box-shadow:
+        0 5px 18px rgba(15,23,42,0.16) !important;
+}
+
+.v-app-bar .v-toolbar-title {
+    color: #ffffff !important;
+    font-weight: 800 !important;
+}
+
+.v-app-bar .v-icon {
+    color: #ffffff !important;
+}
+
+
+/* =====================================================
+   SCROLLBAR
+   ===================================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #e2e8f0;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}

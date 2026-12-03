@@ -1,0 +1,216 @@
+/* =========================================
+   GRELHA
+   ========================================= */
+
+.summary-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =========================================
+   CARTÃO
+   ========================================= */
+
+.summary-card {
+
+    min-height: 120px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px 24px;
+
+    border-radius: 20px;
+
+    box-sizing: border-box;
+
+    color: white;
+
+    box-shadow:
+        0 8px 24px
+        rgba(15, 23, 42, 0.12);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* efeito */
+
+.summary-card:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 12px 28px
+        rgba(15, 23, 42, 0.18);
+}
+
+
+/* =========================================
+   SISTEMA
+   ========================================= */
+
+.system-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #15803d,
+            #22c55e
+        );
+}
+
+
+/* =========================================
+   NORMAL
+   ========================================= */
+
+.normal-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #15803d,
+            #22c55e
+        );
+}
+
+
+/* =========================================
+   ALERTA
+   ========================================= */
+
+.alert-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #d97706,
+            #f59e0b
+        );
+}
+
+
+/* =========================================
+   PERIGO
+   ========================================= */
+
+.danger-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #b91c1c,
+            #ef4444
+        );
+}
+
+
+/* =========================================
+   ÍCONE
+   ========================================= */
+
+.summary-icon {
+
+    width: 54px;
+
+    height: 54px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background:
+        rgba(255,255,255,0.18);
+
+    font-size: 27px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   CONTEÚDO
+   ========================================= */
+
+.summary-content {
+
+    min-width: 0;
+
+}
+
+
+.summary-label {
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.8px;
+
+    text-transform: uppercase;
+
+    opacity: 0.82;
+}
+
+
+.summary-value {
+
+    margin-top: 3px;
+
+    font-size: 28px;
+
+    font-weight: 900;
+
+    line-height: 1.1;
+}
+
+
+.summary-description {
+
+    margin-top: 4px;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    opacity: 0.82;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .summary-grid {
+
+        grid-template-columns:
+            1fr;
+    }
+
+}

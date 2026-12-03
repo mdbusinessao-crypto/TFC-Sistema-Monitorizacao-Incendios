@@ -1,0 +1,206 @@
+.fire-control-card {
+
+    border-radius: 22px;
+
+    padding: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #f8fafc
+        );
+
+    border:
+        1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 28px
+        rgba(15, 23, 42, 0.09);
+
+    transition:
+        all 0.25s ease;
+
+}
+
+
+.fire-control-card.inactive {
+
+    border-left:
+        6px solid #22c55e;
+
+}
+
+
+.fire-control-card.active {
+
+    border-left:
+        6px solid #ef4444;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff1f2,
+            #ffffff
+        );
+
+    box-shadow:
+        0 10px 30px
+        rgba(239, 68, 68, 0.16);
+
+}
+
+
+/* CABEÇALHO */
+
+.fire-header {
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    padding-bottom: 16px;
+
+    border-bottom:
+        1px solid #e2e8f0;
+
+}
+
+
+.fire-title {
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    color: #0f172a;
+
+}
+
+
+.fire-subtitle {
+
+    margin-top: 4px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #64748b;
+
+}
+
+
+.fire-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 14px;
+
+    font-size: 24px;
+
+    background: #f1f5f9;
+
+}
+
+
+/* CORPO */
+
+.fire-body {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 40px;
+
+    margin-top: 18px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.fire-status,
+.fire-mode,
+.fire-danger {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+}
+
+
+.fire-status span,
+.fire-mode span,
+.fire-danger span {
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    color: #64748b;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.6px;
+
+}
+
+
+.fire-status strong {
+
+    font-size: 24px;
+
+    font-weight: 900;
+
+}
+
+
+.fire-control-card.inactive
+.fire-status strong {
+
+    color: #16a34a;
+
+}
+
+
+.fire-control-card.active
+.fire-status strong {
+
+    color: #dc2626;
+
+}
+
+
+.fire-mode strong {
+
+    font-size: 16px;
+
+    color: #334155;
+
+}
+
+
+.fire-danger strong {
+
+    font-size: 16px;
+
+    color: #dc2626;
+
+}
