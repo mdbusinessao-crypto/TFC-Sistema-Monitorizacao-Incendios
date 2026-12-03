@@ -1,0 +1,29 @@
+# Ficheiros temporários
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*_credentials.json
+
+# Arduino IDE
+*.hex
+*.elf
+*.bin
+*.o
+*.d
+
+# Ficheiros de editores
+.vscode/
+.idea/
+
+# Node-RED
+.node-red/
+flows_cred.json
