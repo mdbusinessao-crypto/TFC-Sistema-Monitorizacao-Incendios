@@ -60,7 +60,7 @@
         "connectionTimeoutFieldType": "num",
         "userFieldType": "cred",
         "userEnv": "",
-        "passwordFieldType": "cred",
+        "passwordFieldType": "",
         "passwordEnv": ""
     },
     {
