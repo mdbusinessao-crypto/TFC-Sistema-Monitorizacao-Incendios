@@ -1,0 +1,78 @@
+<div class="incidents-panel">
+
+        <div class="incidents-header">
+            <div>
+                <div class="incidents-title">
+                    Histórico de Incidentes
+                </div>
+                <div class="incidents-subtitle">
+                    Registos recentes do sistema
+                </div>
+            </div>
+
+            <div class="incidents-count">
+                {{ eventos.length }}
+            </div>
+        </div>
+
+        <div v-if="eventos.length === 0" class="empty-state">
+            <div class="empty-icon">✓</div>
+            <div>
+                <strong>Sem incidentes registados</strong>
+                <p>Os novos acontecimentos aparecerão aqui.</p>
+            </div>
+        </div>
+
+        <div v-else class="incidents-table-wrap">
+            <table class="incidents-table">
+                <thead>
+                    <tr>
+                        <th>Data / Hora</th>
+                        <th>Incidente</th>
+                        <th>Sala</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr
+                        v-for="evento in eventos"
+                        :key="evento.id"
+                    >
+                        <td class="date-cell">
+                            <strong>{{ formatarData(evento.data_hora) }}</strong>
+                            <span>{{ formatarHora(evento.data_hora) }}</span>
+                        </td>
+
+                        <td>
+                            <div class="event-type">
+                                <span class="event-icon">
+                                    {{ iconeEvento(evento.tipo) }}
+                                </span>
+                                <span>
+                                    {{ formatarTipo(evento.tipo) }}
+                                </span>
+                            </div>
+                            <div class="event-description">
+                                {{ evento.descricao }}
+                            </div>
+                        </td>
+
+                        <td class="room-cell">
+                            {{ evento.sala || "Sala desconhecida" }}
+                        </td>
+
+                        <td>
+                            <span
+                                class="state-badge"
+                                :class="classeEstado(evento)"
+                            >
+                                {{ textoEstado(evento) }}
+                            </span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>

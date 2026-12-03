@@ -1,0 +1,94 @@
+<div class="rooms-grid">
+
+        <div
+            v-for="sala in salas"
+            :key="sala.sala_id"
+            class="room-card"
+            :class="estadoClasse(sala.estado)"
+        >
+
+            <!-- Cabeçalho da sala -->
+            <div class="room-header">
+
+                <div>
+                    <div class="room-name">
+                        {{ sala.nome }}
+                    </div>
+
+                    <!-- Estado do incêndio -->
+                    <div class="room-status">
+                        {{ textoEstado(sala.estado) }}
+                    </div>
+
+                    <!-- Última atualização -->
+                    <div class="room-update">
+                        {{ ultimaAtualizacao(sala.data_hora) }}
+                    </div>
+
+                    <!-- Estado da comunicação -->
+                    <div
+                        class="connection-status"
+                        :class="conexaoClasse(sala.conexao)"
+                    >
+                        <span class="connection-dot"></span>
+                        {{ textoConexao(sala.conexao) }}
+                    </div>
+
+                </div>
+
+                <!-- Indicador visual do risco -->
+                <div class="room-indicator">
+                    {{ iconeEstado(sala.estado) }}
+                </div>
+
+            </div>
+
+
+            <!-- Dados dos sensores -->
+            <div class="room-data">
+
+                <!-- Temperatura -->
+                <div class="data-item">
+                    <span>Temperatura</span>
+                    <strong>
+                        {{ valor(sala.temperatura, "°C") }}
+                    </strong>
+                </div>
+
+                <!-- Humidade -->
+                <div class="data-item">
+                    <span>Humidade</span>
+                    <strong>
+                        {{ valor(sala.humidade, "%") }}
+                    </strong>
+                </div>
+
+                <!-- MQ-2 -->
+                <div class="data-item">
+                    <span>MQ-2</span>
+                    <strong>
+                        {{ valor(sala.gas, "") }}
+                    </strong>
+                </div>
+
+                <!-- Chama -->
+                <div class="data-item">
+                    <span>Chama</span>
+                    <strong>
+                        {{
+                            sala.temperatura === null ||
+                            sala.temperatura === undefined
+                            ? "— SEM DADOS"
+                            : (
+                                sala.chama === true
+                                ? "🔥 DETECTADA"
+                                : "✓ NÃO DETECTADA"
+                            )
+                        }}
+                    </strong>
+                </div>
+
+            </div>
+
+        </div>
+    </div>

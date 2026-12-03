@@ -1,0 +1,95 @@
+<div class="alerts-panel">
+
+        <!-- Cabeçalho -->
+        <div class="alerts-header">
+
+            <div>
+                <div class="alerts-title">
+                    ALERTAS ATUAIS
+                </div>
+
+                <div class="alerts-subtitle">
+                    Incidentes e comunicação das salas monitorizadas
+                </div>
+            </div>
+
+            <div
+                class="alerts-count"
+                :class="alertas.length > 0 ? 'has-alerts' : 'no-alerts'"
+            >
+                {{ alertas.length }}
+            </div>
+
+        </div>
+
+
+        <!-- Nenhum alerta -->
+        <div
+            v-if="alertas.length === 0"
+            class="no-alerts-box"
+        >
+
+            <div class="no-alerts-icon">
+                ✓
+            </div>
+
+            <div>
+                <div class="no-alerts-title">
+                    NENHUM ALERTA ATIVO
+                </div>
+
+                <div class="no-alerts-text">
+                    Não existem alertas de incêndio nem falhas de
+                    comunicação identificadas nas salas com dados.
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Lista de alertas -->
+        <div
+            v-else
+            class="alerts-list"
+        >
+
+            <div
+                v-for="alerta in alertas"
+                :key="alerta.sala_id + '-' + alerta.tipoAlerta"
+                class="alert-item"
+                :class="classeAlerta(alerta)"
+            >
+
+                <div class="alert-left">
+
+                    <div class="alert-icon">
+                        {{ iconeAlerta(alerta) }}
+                    </div>
+
+                    <div class="alert-info">
+
+                        <div class="alert-room">
+                            {{ alerta.nome }}
+                        </div>
+
+                        <div class="alert-state">
+                            {{ textoEstado(alerta) }}
+                        </div>
+
+                        <div class="alert-description">
+                            {{ descricaoAlerta(alerta) }}
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="alert-time">
+                    {{ hora(alerta.data_hora) }}
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>

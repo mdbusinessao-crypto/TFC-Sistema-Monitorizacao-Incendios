@@ -1,0 +1,107 @@
+<div class="summary-grid">
+
+        <!-- =========================================
+             SISTEMA
+             ========================================= -->
+
+        <div class="summary-card system-card">
+
+            <div class="summary-icon">
+                ✓
+            </div>
+
+            <div class="summary-content">
+
+                <div class="summary-label">
+                    STATUS DO SISTEMA
+                </div>
+
+                <div class="summary-value">
+                    {{ sistemaEstado }}
+                </div>
+
+                <div class="summary-description">
+                    Monitorização em tempo real
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+             ALERTAS
+             ========================================= -->
+
+        <div
+            class="summary-card"
+            :class="alertas > 0
+                ? 'alert-card'
+                : 'normal-card'"
+        >
+
+            <div class="summary-icon">
+                ⚠
+            </div>
+
+            <div class="summary-content">
+
+                <div class="summary-label">
+                    ALERTAS ATUAIS
+                </div>
+
+                <div class="summary-value">
+                    {{ alertas }}
+                </div>
+
+                <div class="summary-description">
+                    {{
+                        alertas === 1
+                        ? "Sala em alerta"
+                        : "Salas em alerta"
+                    }}
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+             INCÊNDIOS
+             ========================================= -->
+
+        <div
+            class="summary-card"
+            :class="incendios > 0
+                ? 'danger-card'
+                : 'normal-card'"
+        >
+
+            <div class="summary-icon">
+                🔥
+            </div>
+
+            <div class="summary-content">
+
+                <div class="summary-label">
+                    INCÊNDIOS DETECTADOS
+                </div>
+
+                <div class="summary-value">
+                    {{ incendios }}
+                </div>
+
+                <div class="summary-description">
+                    {{
+                        incendios === 0
+                        ? "Nenhum incêndio detectado"
+                        : "Incêndio detectado"
+                    }}
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>

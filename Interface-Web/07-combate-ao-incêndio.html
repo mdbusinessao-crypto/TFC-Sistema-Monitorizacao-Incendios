@@ -1,0 +1,64 @@
+<div
+        class="fire-control-card"
+        :class="bombaAtiva ? 'active' : 'inactive'"
+    >
+
+        <div class="fire-header">
+
+            <div>
+                <div class="fire-title">
+                    COMBATE AO INCÊNDIO
+                </div>
+
+                <div class="fire-subtitle">
+                    Controle automático da bomba
+                </div>
+            </div>
+
+            <div class="fire-icon">
+                {{ bombaAtiva ? "🔥" : "💧" }}
+            </div>
+
+        </div>
+
+
+        <div class="fire-body">
+
+            <div class="fire-status">
+
+                <span>Estado da bomba</span>
+
+                <strong>
+                    {{ bombaAtiva ? "ATIVADA" : "DESATIVADA" }}
+                </strong>
+
+            </div>
+
+
+            <div class="fire-mode">
+
+                <span>Modo</span>
+
+                <strong>
+                    AUTOMÁTICO
+                </strong>
+
+            </div>
+
+
+            <div
+                class="fire-danger"
+                v-if="salasEmPerigo.length > 0"
+            >
+
+                <span>Salas em perigo</span>
+
+                <strong>
+                    {{ salasEmPerigo.join(", ") }}
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
