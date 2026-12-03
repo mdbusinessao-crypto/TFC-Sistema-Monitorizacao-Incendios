@@ -101,3 +101,31 @@ Ariane Rossana Bento Bravo da Rosa
 Manuel Domingos Agostinho
 
 Instituição: Instituto Superior Politécnico Metropolitano de Angola (IMETRO)
+
+## Como executar o projecto
+
+Para executar o sistema de monitorização, é necessário preparar os componentes de aquisição, comunicação, processamento, armazenamento e visualização.
+
+### 1. Simulação do ESP32 no Wokwi
+- Abrir o projecto no ambiente Wokwi.
+- Verificar as ligações dos sensores e dos dispositivos de sinalização.
+- Iniciar a simulação para permitir a aquisição e o envio dos dados.
+
+### 2. Configuração do Node-RED
+- Abrir o Node-RED.
+- Importar o ficheiro JSON disponível na pasta `Node-RED/`.
+- Verificar as configurações de comunicação MQTT e da ligação à base de dados.
+- Implementar o fluxo para iniciar o processamento dos dados.
+
+### 3. Configuração da base de dados
+- Preparar uma base de dados PostgreSQL.
+- Executar o ficheiro `estrutura_postgresql.sql`.
+- Utilizar as consultas de `consultas_teste.sql` para verificar os dados armazenados.
+
+### 4. Acesso à interface de monitorização
+- Iniciar o fluxo do Node-RED.
+- Abrir o endereço do Dashboard configurado no Node-RED.
+- Verificar a apresentação dos dados ambientais, estados do sistema, histórico de leituras e notificações.
+
+**Nota:** A execução depende da configuração correcta dos serviços, das credenciais e dos endereços de comunicação utilizados no ambiente de simulação.
+
