@@ -8,9 +8,9 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `local`
 - Página: `não indicada`
 - Grupo: `037ac3e19df0e6be`
-- HTML/Vue: `HTML/01-componente-01.html`
-- JavaScript/Vue: `JavaScript/01-componente-01.js`
-- CSS do componente: `CSS/01-componente-01.css`
+- HTML/Vue: `01-componente-01.html`
+- JavaScript/Vue: `01-componente-01.js`
+- CSS do componente: `01-componente-01.css`
 
 ## 02. Componente-02
 
@@ -18,7 +18,7 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `page:style`
 - Página: `c840b5f46acc692e`
 - Grupo: `não indicado`
-- CSS de página/global: `CSS/02-componente-02.css`
+- CSS de página/global: `02-componente-02.css`
 
 ## 03. Histórico
 
@@ -26,7 +26,7 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `page:style`
 - Página: `a54a4c435a4069a8`
 - Grupo: `não indicado`
-- CSS de página/global: `CSS/03-histórico.css`
+- CSS de página/global: `/03-histórico.css`
 
 ## 04. Eventos
 
@@ -34,7 +34,7 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `page:style`
 - Página: `3fd043a15c6ef4cb`
 - Grupo: `não indicado`
-- CSS de página/global: `CSS/04-eventos.css`
+- CSS de página/global: `/04-eventos.css`
 
 ## 05. global
 
@@ -42,7 +42,7 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `site:style`
 - Página: `não indicada`
 - Grupo: `não indicado`
-- CSS de página/global: `CSS/05-global.css`
+- CSS de página/global: `/05-global.css`
 
 ## 06. Salas Monitoradas
 
@@ -50,9 +50,9 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `local`
 - Página: `não indicada`
 - Grupo: `a56352d289fe47e3`
-- HTML/Vue: `HTML/06-salas-monitoradas.html`
-- JavaScript/Vue: `JavaScript/06-salas-monitoradas.js`
-- CSS do componente: `CSS/06-salas-monitoradas.css`
+- HTML/Vue: `06-salas-monitoradas.html`
+- JavaScript/Vue: `06-salas-monitoradas.js`
+- CSS do componente: `06-salas-monitoradas.css`
 
 ## 07. Combate ao Incêndio
 
@@ -60,9 +60,9 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `local`
 - Página: `não indicada`
 - Grupo: `6d023a50067a10d2`
-- HTML/Vue: `HTML/07-combate-ao-incêndio.html`
-- JavaScript/Vue: `JavaScript/07-combate-ao-incêndio.js`
-- CSS do componente: `CSS/07-combate-ao-incêndio.css`
+- HTML/Vue: `07-combate-ao-incêndio.html`
+- JavaScript/Vue: `07-combate-ao-incêndio.js`
+- CSS do componente: `07-combate-ao-incêndio.css`
 
 ## 08. Componente-08
 
@@ -70,9 +70,9 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `local`
 - Página: `não indicada`
 - Grupo: `18fb1c890fa29180`
-- HTML/Vue: `HTML/08-componente-08.html`
-- JavaScript/Vue: `JavaScript/08-componente-08.js`
-- CSS do componente: `CSS/08-componente-08.css`
+- HTML/Vue: `08-componente-08.html`
+- JavaScript/Vue: `08-componente-08.js`
+- CSS do componente: `08-componente-08.css`
 
 ## 09. Alertas Atuais
 
@@ -80,9 +80,9 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `local`
 - Página: `não indicada`
 - Grupo: `a56352d289fe47e3`
-- HTML/Vue: `HTML/09-alertas-atuais.html`
-- JavaScript/Vue: `JavaScript/09-alertas-atuais.js`
-- CSS do componente: `CSS/09-alertas-atuais.css`
+- HTML/Vue: `09-alertas-atuais.html`
+- JavaScript/Vue: `09-alertas-atuais.js`
+- CSS do componente: `09-alertas-atuais.css`
 
 ## 10. Componente-10
 
@@ -90,6 +90,6 @@ Os nomes abaixo identificam os nós `ui-template` do fluxo original e os ficheir
 - Âmbito no Dashboard: `local`
 - Página: `não indicada`
 - Grupo: `aa834194faf31a05`
-- HTML/Vue: `HTML/10-componente-10.html`
-- JavaScript/Vue: `JavaScript/10-componente-10.js`
-- CSS do componente: `CSS/10-componente-10.css`
+- HTML/Vue: `10-componente-10.html`
+- JavaScript/Vue: `10-componente-10.js`
+- CSS do componente: `10-componente-10.css`
